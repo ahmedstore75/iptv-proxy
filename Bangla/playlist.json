@@ -3582,16 +3582,10 @@
         "url": "https://iptvlive-beta.vercel.app/new-zealand-vs-india-1st-test-india-tour-of-new-zealand-2026-server-2/index.m3u8"
     },
     {
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948297391020x576.jpg",
-        "group": "Cricket",
-        "name": "Hobart Hurricanes vs Sydney Thunder - Group Stage - Women's Big Bash League 2026",
-        "url": "https://iptvlive-beta.vercel.app/hobart-hurricanes-vs-sydney-thunder-group-stage-women-s-big-bash-league-2026/index.m3u8"
-    },
-    {
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17949900031020x576.jpg",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17949959791020x576.jpg",
         "group": "Racing",
-        "name": "FIA F4 World Cup - Day 1 - Race - Macau Grand Prix 2026",
-        "url": "https://iptvlive-beta.vercel.app/fia-f4-world-cup-day-1-race-macau-grand-prix-2026/index.m3u8"
+        "name": "FIA F4 World Cup - Day 2 - Race - Macau Grand Prix 2026",
+        "url": "https://iptvlive-beta.vercel.app/fia-f4-world-cup-day-2-race-macau-grand-prix-2026/index.m3u8"
     },
     {
         "logo": "https://198.195.239.50/img/channels/BTV.HD.png",
@@ -8160,10 +8154,22 @@
         "url": "https://iptvlive-beta.vercel.app/mnx-576p/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nick-jr-india.png",
-        "group": "Kids",
-        "name": "Nick Jr. (India) (576p)",
-        "url": "https://iptvlive-beta.vercel.app/nick-jr-india-576p/index.m3u8"
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-gold-2.png",
+        "group": "Movies hindi",
+        "name": "Star Gold 2 (576p)",
+        "url": "https://iptvlive-beta.vercel.app/star-gold-2-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-gold-romance-c5fa568b2f3a21118f2b.png",
+        "group": "Movies hindi",
+        "name": "Star Gold Romance (576p)",
+        "url": "https://iptvlive-beta.vercel.app/star-gold-romance-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-classic-60a1348c57a3a772d876.png",
+        "group": "Bnagla",
+        "name": "Zee Classic (576p)",
+        "url": "https://iptvlive-beta.vercel.app/zee-classic-576p/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-kashir.png",
@@ -8194,6 +8200,24 @@
         "group": "Bnagla",
         "name": "Nepal 1 (576p)",
         "url": "https://iptvlive-beta.vercel.app/nepal-1-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/apna-punjab-tv-india-23af30c75dadda3dde96.png",
+        "group": "Bnagla",
+        "name": "Apna Punjab TV (India) (576p)",
+        "url": "https://iptvlive-beta.vercel.app/apna-punjab-tv-india-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-sports-ten-5.png",
+        "group": "Sports",
+        "name": "Sony Sports Ten 5 (576p)",
+        "url": "https://iptvlive-beta.vercel.app/sony-sports-ten-5-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/unite8-sports-1-c39b236b6693e186f49c.png",
+        "group": "Sports",
+        "name": "Unite8 Sports 1 (576p)",
+        "url": "https://iptvlive-beta.vercel.app/unite8-sports-1-576p/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pictures.png",
@@ -8620,12 +8644,6 @@
         "group": "Back channel",
         "name": "B4U Music_48",
         "url": "https://iptvlive-beta.vercel.app/b4u-music-48/index.m3u8"
-    },
-    {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png",
-        "group": "Back channel",
-        "name": "Music India_49",
-        "url": "https://iptvlive-beta.vercel.app/music-india-49/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png",
@@ -11164,6 +11182,12 @@
         "group": "Back channel",
         "name": "B4U Movies_559",
         "url": "https://iptvlive-beta.vercel.app/b4u-movies-559/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
+        "group": "Back channel",
+        "name": "B4U Music_560",
+        "url": "https://iptvlive-beta.vercel.app/b4u-music-560/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png",

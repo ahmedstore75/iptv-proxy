@@ -1791,11 +1791,8 @@ https://iptvlive-beta.vercel.app/rtve-24h/index.m3u8
 #EXTINF:-1 tvg-id="tapmad-19065" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17945538171020x576.jpg" group-title="Cricket", New Zealand vs India - 1st Test - India Tour of New Zealand 2026 - Server 2
 https://iptvlive-beta.vercel.app/new-zealand-vs-india-1st-test-india-tour-of-new-zealand-2026-server-2/index.m3u8
 
-#EXTINF:-1 tvg-id="tapmad-19206" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948297391020x576.jpg" group-title="Cricket", Hobart Hurricanes vs Sydney Thunder - Group Stage - Women's Big Bash League 2026
-https://iptvlive-beta.vercel.app/hobart-hurricanes-vs-sydney-thunder-group-stage-women-s-big-bash-league-2026/index.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20302" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17949900031020x576.jpg" group-title="Racing", FIA F4 World Cup - Day 1 - Race - Macau Grand Prix 2026
-https://iptvlive-beta.vercel.app/fia-f4-world-cup-day-1-race-macau-grand-prix-2026/index.m3u8
+#EXTINF:-1 tvg-id="tapmad-20320" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17949959791020x576.jpg" group-title="Racing", FIA F4 World Cup - Day 2 - Race - Macau Grand Prix 2026
+https://iptvlive-beta.vercel.app/fia-f4-world-cup-day-2-race-macau-grand-prix-2026/index.m3u8
 
 #EXTINF:-1 tvg-id="btv" tvg-name="BTV" tvg-logo="https://198.195.239.50/img/channels/BTV.HD.png", BTV
 https://iptvlive-beta.vercel.app/btv-1/index.m3u8
@@ -4080,8 +4077,14 @@ https://iptvlive-beta.vercel.app/ayush-next-communication-network-576p/index.m3u
 #EXTINF:-1 tvg-id="MNX.in@SD" tvg-name="MNX (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mnx.png" group-title="Bnagla" x-discovery-source-country="IN",MNX (576p)
 https://iptvlive-beta.vercel.app/mnx-576p/index.m3u8
 
-#EXTINF:-1 tvg-id="NickJr.in@SD" tvg-name="Nick Jr. (India) (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nick-jr-india.png" group-title="Kids" x-discovery-source-country="BD",Nick Jr. (India) (576p)
-https://iptvlive-beta.vercel.app/nick-jr-india-576p/index.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in@SD" tvg-name="Star Gold 2 (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-gold-2.png" tvg-country="IN" group-title="Movies hindi" x-discovery-source-country="IN",Star Gold 2 (576p)
+https://iptvlive-beta.vercel.app/star-gold-2-576p/index.m3u8
+
+#EXTINF:-1 tvg-id="StarGoldRomance.in@SD" tvg-name="Star Gold Romance (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-gold-romance-c5fa568b2f3a21118f2b.png" tvg-country="IN" group-title="Movies hindi" x-discovery-source-country="IN",Star Gold Romance (576p)
+https://iptvlive-beta.vercel.app/star-gold-romance-576p/index.m3u8
+
+#EXTINF:-1 tvg-id="ZeeClassic.in@SD" tvg-name="Zee Classic (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-classic-60a1348c57a3a772d876.png" tvg-country="IN" group-title="Bnagla" x-discovery-source-country="IN",Zee Classic (576p)
+https://iptvlive-beta.vercel.app/zee-classic-576p/index.m3u8
 
 #EXTINF:-1 tvg-id="DDKashir.in@SD" tvg-name="DD Kashir (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-kashir.png" group-title="Bnagla" x-discovery-source-country="IN",DD Kashir (576p)
 https://iptvlive-beta.vercel.app/dd-kashir-576p/index.m3u8
@@ -4097,6 +4100,15 @@ https://iptvlive-beta.vercel.app/mh-one-movies-576p/index.m3u8
 
 #EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-name="Nepal 1 (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nepal-1.png" group-title="Bnagla" x-discovery-source-country="IN",Nepal 1 (576p)
 https://iptvlive-beta.vercel.app/nepal-1-576p/index.m3u8
+
+#EXTINF:-1 tvg-id="ApnaPunjabTV.in@SD" tvg-name="Apna Punjab TV (India) (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/apna-punjab-tv-india-23af30c75dadda3dde96.png" tvg-country="IN" group-title="Bnagla" x-discovery-source-country="IN",Apna Punjab TV (India) (576p)
+https://iptvlive-beta.vercel.app/apna-punjab-tv-india-576p/index.m3u8
+
+#EXTINF:-1 tvg-id="SonySportsTen5.in@SD" tvg-name="Sony Sports Ten 5 (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-sports-ten-5.png" tvg-country="IN" group-title="Sports" x-discovery-source-country="IN",Sony Sports Ten 5 (576p)
+https://iptvlive-beta.vercel.app/sony-sports-ten-5-576p/index.m3u8
+
+#EXTINF:-1 tvg-id="Unite8Sports1.in@SD" tvg-name="Unite8 Sports 1 (576p)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/unite8-sports-1-c39b236b6693e186f49c.png" tvg-country="IN" group-title="Sports" x-discovery-source-country="IN",Unite8 Sports 1 (576p)
+https://iptvlive-beta.vercel.app/unite8-sports-1-576p/index.m3u8
 
 #EXTINF:-1 tvg-id="AndPictures.in@SD" tvg-name="&pictures" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pictures.png" channel-id="AndPictures.in@SD" tvg-country="IN" tvg-language="hin" group-title="Bnagla",&pictures
 https://iptvlive-beta.vercel.app/pictures-1/index.m3u8
@@ -4310,9 +4322,6 @@ https://iptvlive-beta.vercel.app/9xm-47/index.m3u8
 
 #EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-name="B4U Music_48" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png" tvg-chno="175" channel-id="B4UMusic.in@India" tvg-country="IN" tvg-language="hin" group-title="Back channel",B4U Music_48
 https://iptvlive-beta.vercel.app/b4u-music-48/index.m3u8
-
-#EXTINF:-1 tvg-id="MusicIndia.in@SD" tvg-name="Music India_49" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png" tvg-chno="195" channel-id="MusicIndia.in@SD" tvg-country="IN" tvg-language="hin" group-title="Back channel",Music India_49
-https://iptvlive-beta.vercel.app/music-india-49/index.m3u8
 
 #EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal_50" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png" tvg-chno="246" channel-id="DangalTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Back channel",Dangal_50
 https://iptvlive-beta.vercel.app/dangal-50/index.m3u8
@@ -5582,6 +5591,9 @@ https://iptvlive-beta.vercel.app/b4u-movies-558/index.m3u8
 
 #EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-name="B4U Movies_559" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png" channel-id="B4UMovies.in@India" tvg-country="IN" tvg-language="hin" group-title="Back channel",B4U Movies_559
 https://iptvlive-beta.vercel.app/b4u-movies-559/index.m3u8
+
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-name="B4U Music_560" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png" channel-id="B4UMusic.in@India" tvg-country="IN" tvg-language="hin" group-title="Back channel",B4U Music_560
+https://iptvlive-beta.vercel.app/b4u-music-560/index.m3u8
 
 #EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV_561" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png" channel-id="BanglaTV.bd" tvg-country="BD" tvg-language="ben" group-title="Back channel",Bangla TV_561
 https://iptvlive-beta.vercel.app/bangla-tv-561/index.m3u8
