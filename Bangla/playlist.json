@@ -3576,12 +3576,6 @@
         "url": "https://iptvlive-beta.vercel.app/rtve-24h/index.m3u8"
     },
     {
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17945538171020x576.jpg",
-        "group": "Cricket",
-        "name": "New Zealand vs India - 1st Test - India Tour of New Zealand 2026 - Server 2",
-        "url": "https://iptvlive-beta.vercel.app/new-zealand-vs-india-1st-test-india-tour-of-new-zealand-2026-server-2/index.m3u8"
-    },
-    {
         "logo": "https://198.195.239.50/img/channels/BTV.HD.png",
         "group": "General",
         "name": "BTV",
@@ -4518,7 +4512,7 @@
         "url": "https://iptvlive-beta.vercel.app/assam-talks/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla-hd.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla.png",
         "group": "Indian Bangla",
         "name": "Colors Bangla",
         "url": "https://iptvlive-beta.vercel.app/colors-bangla-2/index.m3u8"
@@ -4914,7 +4908,7 @@
         "url": "https://iptvlive-beta.vercel.app/tlc-hd/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/travel-channel.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg",
         "group": "English",
         "name": "Travel Channel",
         "url": "https://iptvlive-beta.vercel.app/travel-channel/index.m3u8"
@@ -5844,7 +5838,7 @@
         "url": "https://iptvlive-beta.vercel.app/nh-bollyraga/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oli-tv-india-b4a7917c53.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oli-tv.png",
         "group": "Indian music",
         "name": "Oli TV",
         "url": "https://iptvlive-beta.vercel.app/oli-tv/index.m3u8"
@@ -6954,6 +6948,42 @@
         "url": "https://iptvlive-beta.vercel.app/fon-music/index.m3u8"
     },
     {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+        "group": "Bnagla",
+        "name": "Fashion&LifeStyle",
+        "url": "https://iptvlive-beta.vercel.app/fashion-lifestyle/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+        "group": "Bnagla",
+        "name": "FashionBox",
+        "url": "https://iptvlive-beta.vercel.app/fashionbox/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+        "group": "Bnagla",
+        "name": "FashionTV",
+        "url": "https://iptvlive-beta.vercel.app/fashiontv/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+        "group": "Bnagla",
+        "name": "FashionTV Paris L'Original",
+        "url": "https://iptvlive-beta.vercel.app/fashiontv-paris-l-original/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fashion-tv-aa7f9461cf.png",
+        "group": "Bnagla",
+        "name": "FashionTV Secrets",
+        "url": "https://iptvlive-beta.vercel.app/fashiontv-secrets/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/digital-fashion.png",
+        "group": "Bnagla",
+        "name": "Global Fashion Channel",
+        "url": "https://iptvlive-beta.vercel.app/global-fashion-channel/index.m3u8"
+    },
+    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/grand-cinema.png",
         "group": "Bnagla",
         "name": "Grand Cinema",
@@ -7000,12 +7030,6 @@
         "group": "Bnagla",
         "name": "Movie Dome Family",
         "url": "https://iptvlive-beta.vercel.app/movie-dome-family/index.m3u8"
-    },
-    {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movies-now-plus-0cafc6cc49572c25cbc8.png",
-        "group": "Bnagla",
-        "name": "Movies Now+",
-        "url": "https://iptvlive-beta.vercel.app/movies-now-1/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movies-thriller.png",
@@ -7854,12 +7878,6 @@
         "url": "https://iptvlive-beta.vercel.app/fight-network/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fight-tv.png",
-        "group": "Sports",
-        "name": "Fight TV",
-        "url": "https://iptvlive-beta.vercel.app/fight-tv/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fite-24-7.png",
         "group": "Sports",
         "name": "FITE 24",
@@ -7888,12 +7906,6 @@
         "group": "Sports",
         "name": "Futbol",
         "url": "https://iptvlive-beta.vercel.app/futbol/index.m3u8"
-    },
-    {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/futbol-tv-068fcbdde9.png",
-        "group": "Sports",
-        "name": "Futbol TV",
-        "url": "https://iptvlive-beta.vercel.app/futbol-tv/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/golf-channel-73bed53091.png",
@@ -8218,6 +8230,30 @@
         "group": "Sports",
         "name": "X SPORT",
         "url": "https://iptvlive-beta.vercel.app/x-sport/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ayush-next-communication-network-f7c7f33323dd3095ae15.png",
+        "group": "Bnagla",
+        "name": "Ayush Next Communication Network (576p)",
+        "url": "https://iptvlive-beta.vercel.app/ayush-next-communication-network-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ccv.png",
+        "group": "Bnagla",
+        "name": "CCV (480p)",
+        "url": "https://iptvlive-beta.vercel.app/ccv-480p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-sports-ten-1.png",
+        "group": "Sports",
+        "name": "Sony Sports Ten 1 (576p)",
+        "url": "https://iptvlive-beta.vercel.app/sony-sports-ten-1-576p/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/safari-tv.png",
+        "group": "Bnagla",
+        "name": "Safari TV (576p)",
+        "url": "https://iptvlive-beta.vercel.app/safari-tv-576p/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/7x-music.png",
@@ -8744,74 +8780,80 @@
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/disney-channel-india.png",
         "group": "Back channel",
-        "name": "Disney Channel_76",
-        "url": "https://iptvlive-beta.vercel.app/disney-channel-76/index.m3u8"
+        "name": "Disney Channel_75",
+        "url": "https://iptvlive-beta.vercel.app/disney-channel-75/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pbs-kids.png",
         "group": "Back channel",
-        "name": "PBS Kids_78",
-        "url": "https://iptvlive-beta.vercel.app/pbs-kids-78/index.m3u8"
+        "name": "PBS Kids_77",
+        "url": "https://iptvlive-beta.vercel.app/pbs-kids-77/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deen-tv-576p.png",
         "group": "Back channel",
-        "name": "Deen TV_82",
-        "url": "https://iptvlive-beta.vercel.app/deen-tv-82/index.m3u8"
+        "name": "Deen TV_81",
+        "url": "https://iptvlive-beta.vercel.app/deen-tv-81/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eman-tv-482a6c2567.png",
         "group": "Back channel",
-        "name": "Eman Channel_83",
-        "url": "https://iptvlive-beta.vercel.app/eman-channel-83/index.m3u8"
+        "name": "Eman Channel_82",
+        "url": "https://iptvlive-beta.vercel.app/eman-channel-82/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bahrain-sports-2.png",
         "group": "Back channel",
-        "name": "Bahrain Sports 2_88",
-        "url": "https://iptvlive-beta.vercel.app/bahrain-sports-2-88/index.m3u8"
+        "name": "Bahrain Sports 2_87",
+        "url": "https://iptvlive-beta.vercel.app/bahrain-sports-2-87/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports.png",
         "group": "Back channel",
-        "name": "beIN SPORTS_89",
-        "url": "https://iptvlive-beta.vercel.app/bein-sports-89/index.m3u8"
+        "name": "beIN SPORTS_88",
+        "url": "https://iptvlive-beta.vercel.app/bein-sports-88/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports-1.png",
         "group": "Back channel",
-        "name": "beIN SPORTS 1_90",
-        "url": "https://iptvlive-beta.vercel.app/bein-sports-1-90/index.m3u8"
+        "name": "beIN SPORTS 1_89",
+        "url": "https://iptvlive-beta.vercel.app/bein-sports-1-89/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cricket-gold.png",
         "group": "Back channel",
-        "name": "Cricket Gold_91",
-        "url": "https://iptvlive-beta.vercel.app/cricket-gold-91/index.m3u8"
+        "name": "Cricket Gold_90",
+        "url": "https://iptvlive-beta.vercel.app/cricket-gold-90/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn.png",
         "group": "Back channel",
-        "name": "ESPN_93",
-        "url": "https://iptvlive-beta.vercel.app/espn-93/index.m3u8"
+        "name": "ESPN_92",
+        "url": "https://iptvlive-beta.vercel.app/espn-92/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fifa.png",
         "group": "Back channel",
-        "name": "FIFA+_94",
-        "url": "https://iptvlive-beta.vercel.app/fifa-94/index.m3u8"
+        "name": "FIFA+_93",
+        "url": "https://iptvlive-beta.vercel.app/fifa-93/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fox-sports-1.png",
         "group": "Back channel",
-        "name": "Fox Sports 1_95",
-        "url": "https://iptvlive-beta.vercel.app/fox-sports-1-95/index.m3u8"
+        "name": "Fox Sports 1_94",
+        "url": "https://iptvlive-beta.vercel.app/fox-sports-1-94/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-sports-2.png",
         "group": "Back channel",
-        "name": "Star Sports 2_103",
-        "url": "https://iptvlive-beta.vercel.app/star-sports-2-103/index.m3u8"
+        "name": "Star Sports 2_102",
+        "url": "https://iptvlive-beta.vercel.app/star-sports-2-102/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/7s-music.png",
+        "group": "Back channel",
+        "name": "7S Music_108",
+        "url": "https://iptvlive-beta.vercel.app/7s-music-108/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/7s-music.png",
@@ -8820,10 +8862,10 @@
         "url": "https://iptvlive-beta.vercel.app/7s-music-109/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/7s-music.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalwa.png",
         "group": "Back channel",
-        "name": "7S Music_110",
-        "url": "https://iptvlive-beta.vercel.app/7s-music-110/index.m3u8"
+        "name": "9X Jalwa_110",
+        "url": "https://iptvlive-beta.vercel.app/9x-jalwa-110/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalwa.png",
@@ -8838,16 +8880,16 @@
         "url": "https://iptvlive-beta.vercel.app/9x-jalwa-112/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalwa.png",
-        "group": "Back channel",
-        "name": "9X Jalwa_113",
-        "url": "https://iptvlive-beta.vercel.app/9x-jalwa-113/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-jhakaas.png",
         "group": "Back channel",
-        "name": "9X Jhakaas_114",
-        "url": "https://iptvlive-beta.vercel.app/9x-jhakaas-114/index.m3u8"
+        "name": "9X Jhakaas_113",
+        "url": "https://iptvlive-beta.vercel.app/9x-jhakaas-113/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-tashan.png",
+        "group": "Back channel",
+        "name": "9X Tashan_114",
+        "url": "https://iptvlive-beta.vercel.app/9x-tashan-114/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-tashan.png",
@@ -8868,10 +8910,10 @@
         "url": "https://iptvlive-beta.vercel.app/9x-tashan-117/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-tashan.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png",
         "group": "Back channel",
-        "name": "9X Tashan_118",
-        "url": "https://iptvlive-beta.vercel.app/9x-tashan-118/index.m3u8"
+        "name": "9XM_118",
+        "url": "https://iptvlive-beta.vercel.app/9xm-118/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png",
@@ -8886,10 +8928,10 @@
         "url": "https://iptvlive-beta.vercel.app/9xm-120/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png",
         "group": "Back channel",
-        "name": "9XM_121",
-        "url": "https://iptvlive-beta.vercel.app/9xm-121/index.m3u8"
+        "name": "Aakaash Aath_122",
+        "url": "https://iptvlive-beta.vercel.app/aakaash-aath-122/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png",
@@ -8898,28 +8940,28 @@
         "url": "https://iptvlive-beta.vercel.app/aakaash-aath-123/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png",
-        "group": "Back channel",
-        "name": "Aakaash Aath_124",
-        "url": "https://iptvlive-beta.vercel.app/aakaash-aath-124/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/al-quran-al-kareem-tv.png",
         "group": "Back channel",
-        "name": "Al Quran Al Kareem TV_125",
-        "url": "https://iptvlive-beta.vercel.app/al-quran-al-kareem-tv-125/index.m3u8"
+        "name": "Al Quran Al Kareem TV_124",
+        "url": "https://iptvlive-beta.vercel.app/al-quran-al-kareem-tv-124/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/all-time-movies.png",
         "group": "Back channel",
-        "name": "All Time Movies_126",
-        "url": "https://iptvlive-beta.vercel.app/all-time-movies-126/index.m3u8"
+        "name": "All Time Movies_125",
+        "url": "https://iptvlive-beta.vercel.app/all-time-movies-125/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amar-bangla.png",
         "group": "Back channel",
-        "name": "Amar Bangla_127",
-        "url": "https://iptvlive-beta.vercel.app/amar-bangla-127/index.m3u8"
+        "name": "Amar Bangla_126",
+        "url": "https://iptvlive-beta.vercel.app/amar-bangla-126/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amar-bangla-digital.png",
+        "group": "Back channel",
+        "name": "Amar Bangla Digital_127",
+        "url": "https://iptvlive-beta.vercel.app/amar-bangla-digital-127/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amar-bangla-digital.png",
@@ -8928,10 +8970,10 @@
         "url": "https://iptvlive-beta.vercel.app/amar-bangla-digital-128/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amar-bangla-digital.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amrita-tv.png",
         "group": "Back channel",
-        "name": "Amar Bangla Digital_129",
-        "url": "https://iptvlive-beta.vercel.app/amar-bangla-digital-129/index.m3u8"
+        "name": "Amrita TV_129",
+        "url": "https://iptvlive-beta.vercel.app/amrita-tv-129/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amrita-tv.png",
@@ -8940,16 +8982,16 @@
         "url": "https://iptvlive-beta.vercel.app/amrita-tv-130/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amrita-tv.png",
-        "group": "Back channel",
-        "name": "Amrita TV_131",
-        "url": "https://iptvlive-beta.vercel.app/amrita-tv-131/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/anand-tv.png",
         "group": "Back channel",
-        "name": "Anand TV_132",
-        "url": "https://iptvlive-beta.vercel.app/anand-tv-132/index.m3u8"
+        "name": "Anand TV_131",
+        "url": "https://iptvlive-beta.vercel.app/anand-tv-131/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
+        "group": "Back channel",
+        "name": "Ananda TV_133",
+        "url": "https://iptvlive-beta.vercel.app/ananda-tv-133/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
@@ -8958,10 +9000,10 @@
         "url": "https://iptvlive-beta.vercel.app/ananda-tv-134/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/anjan-tv.png",
         "group": "Back channel",
-        "name": "Ananda TV_135",
-        "url": "https://iptvlive-beta.vercel.app/ananda-tv-135/index.m3u8"
+        "name": "Anjan TV_137",
+        "url": "https://iptvlive-beta.vercel.app/anjan-tv-137/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/anjan-tv.png",
@@ -8970,22 +9012,22 @@
         "url": "https://iptvlive-beta.vercel.app/anjan-tv-138/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/anjan-tv.png",
-        "group": "Back channel",
-        "name": "Anjan TV_139",
-        "url": "https://iptvlive-beta.vercel.app/anjan-tv-139/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asianet-576p.png",
         "group": "Back channel",
-        "name": "Asianet_140",
-        "url": "https://iptvlive-beta.vercel.app/asianet-140/index.m3u8"
+        "name": "Asianet_139",
+        "url": "https://iptvlive-beta.vercel.app/asianet-139/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asianet-middle-east-576p.png",
         "group": "Back channel",
-        "name": "Asianet Middle East_141",
-        "url": "https://iptvlive-beta.vercel.app/asianet-middle-east-141/index.m3u8"
+        "name": "Asianet Middle East_140",
+        "url": "https://iptvlive-beta.vercel.app/asianet-middle-east-140/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla.png",
+        "group": "Back channel",
+        "name": "ATN Bangla_141",
+        "url": "https://iptvlive-beta.vercel.app/atn-bangla-141/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla.png",
@@ -8994,10 +9036,10 @@
         "url": "https://iptvlive-beta.vercel.app/atn-bangla-142/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla-uk.png",
         "group": "Back channel",
-        "name": "ATN Bangla_143",
-        "url": "https://iptvlive-beta.vercel.app/atn-bangla-143/index.m3u8"
+        "name": "ATN Bangla UK_144",
+        "url": "https://iptvlive-beta.vercel.app/atn-bangla-uk-144/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla-uk.png",
@@ -9006,22 +9048,22 @@
         "url": "https://iptvlive-beta.vercel.app/atn-bangla-uk-145/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla-uk.png",
-        "group": "Back channel",
-        "name": "ATN Bangla UK_146",
-        "url": "https://iptvlive-beta.vercel.app/atn-bangla-uk-146/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-news-e0442addb4.png",
         "group": "Back channel",
-        "name": "ATN News_147",
-        "url": "https://iptvlive-beta.vercel.app/atn-news-147/index.m3u8"
+        "name": "ATN News_146",
+        "url": "https://iptvlive-beta.vercel.app/atn-news-146/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/azan-tv-15e8ac79.png",
         "group": "Back channel",
-        "name": "Azan TV_149",
-        "url": "https://iptvlive-beta.vercel.app/azan-tv-149/index.m3u8"
+        "name": "Azan TV_148",
+        "url": "https://iptvlive-beta.vercel.app/azan-tv-148/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-kadak.png",
+        "group": "Back channel",
+        "name": "B4U Kadak_149",
+        "url": "https://iptvlive-beta.vercel.app/b4u-kadak-149/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-kadak.png",
@@ -9048,10 +9090,10 @@
         "url": "https://iptvlive-beta.vercel.app/b4u-kadak-153/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-kadak.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
         "group": "Back channel",
-        "name": "B4U Kadak_154",
-        "url": "https://iptvlive-beta.vercel.app/b4u-kadak-154/index.m3u8"
+        "name": "B4U Movies_154",
+        "url": "https://iptvlive-beta.vercel.app/b4u-movies-154/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
@@ -9072,10 +9114,10 @@
         "url": "https://iptvlive-beta.vercel.app/b4u-movies-157/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
         "group": "Back channel",
-        "name": "B4U Movies_158",
-        "url": "https://iptvlive-beta.vercel.app/b4u-movies-158/index.m3u8"
+        "name": "B4U Music_159",
+        "url": "https://iptvlive-beta.vercel.app/b4u-music-159/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
@@ -9102,10 +9144,10 @@
         "url": "https://iptvlive-beta.vercel.app/b4u-music-163/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/balle-balle.png",
         "group": "Back channel",
-        "name": "B4U Music_164",
-        "url": "https://iptvlive-beta.vercel.app/b4u-music-164/index.m3u8"
+        "name": "Balle Balle_166",
+        "url": "https://iptvlive-beta.vercel.app/balle-balle-166/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/balle-balle.png",
@@ -9132,16 +9174,16 @@
         "url": "https://iptvlive-beta.vercel.app/balle-balle-170/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/balle-balle.png",
-        "group": "Back channel",
-        "name": "Balle Balle_171",
-        "url": "https://iptvlive-beta.vercel.app/balle-balle-171/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png",
         "group": "Back channel",
-        "name": "Bangla TV_172",
-        "url": "https://iptvlive-beta.vercel.app/bangla-tv-172/index.m3u8"
+        "name": "Bangla TV_171",
+        "url": "https://iptvlive-beta.vercel.app/bangla-tv-171/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/banglavision.png",
+        "group": "Back channel",
+        "name": "Bangla Vision_172",
+        "url": "https://iptvlive-beta.vercel.app/bangla-vision-172/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/banglavision.png",
@@ -9150,22 +9192,22 @@
         "url": "https://iptvlive-beta.vercel.app/bangla-vision-173/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/banglavision.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports-xtra.png",
         "group": "Back channel",
-        "name": "Bangla Vision_174",
-        "url": "https://iptvlive-beta.vercel.app/bangla-vision-174/index.m3u8"
+        "name": "beIN SPORTS XTRA_175",
+        "url": "https://iptvlive-beta.vercel.app/bein-sports-xtra-175/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports-xtra.png",
         "group": "Back channel",
-        "name": "beIN SPORTS XTRA_176",
-        "url": "https://iptvlive-beta.vercel.app/bein-sports-xtra-176/index.m3u8"
+        "name": "beIN SPORTS XTRA_178",
+        "url": "https://iptvlive-beta.vercel.app/bein-sports-xtra-178/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bein-sports-xtra.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bhojpuri-cinema.png",
         "group": "Back channel",
-        "name": "beIN SPORTS XTRA_179",
-        "url": "https://iptvlive-beta.vercel.app/bein-sports-xtra-179/index.m3u8"
+        "name": "Bhojpuri Cinema_179",
+        "url": "https://iptvlive-beta.vercel.app/bhojpuri-cinema-179/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bhojpuri-cinema.png",
@@ -9182,8 +9224,8 @@
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bhojpuri-cinema.png",
         "group": "Back channel",
-        "name": "Bhojpuri Cinema_182",
-        "url": "https://iptvlive-beta.vercel.app/bhojpuri-cinema-182/index.m3u8"
+        "name": "Bhojpuri Cinema_183",
+        "url": "https://iptvlive-beta.vercel.app/bhojpuri-cinema-183/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bhojpuri-cinema.png",
@@ -9192,10 +9234,10 @@
         "url": "https://iptvlive-beta.vercel.app/bhojpuri-cinema-184/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bhojpuri-cinema.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png",
         "group": "Back channel",
-        "name": "Bhojpuri Cinema_185",
-        "url": "https://iptvlive-beta.vercel.app/bhojpuri-cinema-185/index.m3u8"
+        "name": "Boishakhi TV_185",
+        "url": "https://iptvlive-beta.vercel.app/boishakhi-tv-185/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png",
@@ -9204,22 +9246,22 @@
         "url": "https://iptvlive-beta.vercel.app/boishakhi-tv-186/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png",
-        "group": "Back channel",
-        "name": "Boishakhi TV_187",
-        "url": "https://iptvlive-beta.vercel.app/boishakhi-tv-187/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-9.png",
         "group": "Back channel",
-        "name": "Channel 9_190",
-        "url": "https://iptvlive-beta.vercel.app/channel-9-190/index.m3u8"
+        "name": "Channel 9_189",
+        "url": "https://iptvlive-beta.vercel.app/channel-9-189/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-52.png",
         "group": "Back channel",
-        "name": "Channel 52_193",
-        "url": "https://iptvlive-beta.vercel.app/channel-52-193/index.m3u8"
+        "name": "Channel 52_192",
+        "url": "https://iptvlive-beta.vercel.app/channel-52-192/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png",
+        "group": "Back channel",
+        "name": "Channel I_193",
+        "url": "https://iptvlive-beta.vercel.app/channel-i-193/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png",
@@ -9234,10 +9276,10 @@
         "url": "https://iptvlive-beta.vercel.app/channel-i-195/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s.png",
         "group": "Back channel",
-        "name": "Channel I_196",
-        "url": "https://iptvlive-beta.vercel.app/channel-i-196/index.m3u8"
+        "name": "Channel S_197",
+        "url": "https://iptvlive-beta.vercel.app/channel-s-197/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s.png",
@@ -9252,28 +9294,28 @@
         "url": "https://iptvlive-beta.vercel.app/channel-s-199/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s.png",
-        "group": "Back channel",
-        "name": "Channel S_200",
-        "url": "https://iptvlive-beta.vercel.app/channel-s-200/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-s-uk.png",
         "group": "Back channel",
-        "name": "Channel S UK_201",
-        "url": "https://iptvlive-beta.vercel.app/channel-s-uk-201/index.m3u8"
+        "name": "Channel S UK_200",
+        "url": "https://iptvlive-beta.vercel.app/channel-s-uk-200/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-rishtey.png",
         "group": "Back channel",
-        "name": "Colors Rishtey_203",
-        "url": "https://iptvlive-beta.vercel.app/colors-rishtey-203/index.m3u8"
+        "name": "Colors Rishtey_202",
+        "url": "https://iptvlive-beta.vercel.app/colors-rishtey-202/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-tamil.png",
         "group": "Back channel",
-        "name": "Colors Tamil_204",
-        "url": "https://iptvlive-beta.vercel.app/colors-tamil-204/index.m3u8"
+        "name": "Colors Tamil_203",
+        "url": "https://iptvlive-beta.vercel.app/colors-tamil-203/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cricket-gold.png",
+        "group": "Back channel",
+        "name": "Cricket Gold_204",
+        "url": "https://iptvlive-beta.vercel.app/cricket-gold-204/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cricket-gold.png",
@@ -9282,16 +9324,16 @@
         "url": "https://iptvlive-beta.vercel.app/cricket-gold-205/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cricket-gold.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png",
         "group": "Back channel",
-        "name": "Cricket Gold_206",
-        "url": "https://iptvlive-beta.vercel.app/cricket-gold-206/index.m3u8"
+        "name": "Dangal_207",
+        "url": "https://iptvlive-beta.vercel.app/dangal-207/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png",
         "group": "Back channel",
-        "name": "Dangal_208",
-        "url": "https://iptvlive-beta.vercel.app/dangal-208/index.m3u8"
+        "name": "Dangal_209",
+        "url": "https://iptvlive-beta.vercel.app/dangal-209/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png",
@@ -9312,10 +9354,10 @@
         "url": "https://iptvlive-beta.vercel.app/dangal-212/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal-2.png",
         "group": "Back channel",
-        "name": "Dangal_213",
-        "url": "https://iptvlive-beta.vercel.app/dangal-213/index.m3u8"
+        "name": "Dangal 2_213",
+        "url": "https://iptvlive-beta.vercel.app/dangal-2-213/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal-2.png",
@@ -9336,88 +9378,88 @@
         "url": "https://iptvlive-beta.vercel.app/dangal-2-216/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dangal-2.png",
-        "group": "Back channel",
-        "name": "Dangal 2_217",
-        "url": "https://iptvlive-beta.vercel.app/dangal-2-217/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dbc-news.png",
         "group": "Back channel",
-        "name": "DBC News_219",
-        "url": "https://iptvlive-beta.vercel.app/dbc-news-219/index.m3u8"
+        "name": "DBC News_218",
+        "url": "https://iptvlive-beta.vercel.app/dbc-news-218/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-arun-prabha.png",
         "group": "Back channel",
-        "name": "DD Arun Prabha_220",
-        "url": "https://iptvlive-beta.vercel.app/dd-arun-prabha-220/index.m3u8"
+        "name": "DD Arun Prabha_219",
+        "url": "https://iptvlive-beta.vercel.app/dd-arun-prabha-219/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-bangla.png",
         "group": "Back channel",
-        "name": "DD Bangla_221",
-        "url": "https://iptvlive-beta.vercel.app/dd-bangla-221/index.m3u8"
+        "name": "DD Bangla_220",
+        "url": "https://iptvlive-beta.vercel.app/dd-bangla-220/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-bangla.png",
         "group": "Back channel",
-        "name": "DD Bangla_223",
-        "url": "https://iptvlive-beta.vercel.app/dd-bangla-223/index.m3u8"
+        "name": "DD Bangla_222",
+        "url": "https://iptvlive-beta.vercel.app/dd-bangla-222/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-bihar.png",
         "group": "Back channel",
-        "name": "DD Bihar_224",
-        "url": "https://iptvlive-beta.vercel.app/dd-bihar-224/index.m3u8"
+        "name": "DD Bihar_223",
+        "url": "https://iptvlive-beta.vercel.app/dd-bihar-223/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-chandana.png",
         "group": "Back channel",
-        "name": "DD Chandana_225",
-        "url": "https://iptvlive-beta.vercel.app/dd-chandana-225/index.m3u8"
+        "name": "DD Chandana_224",
+        "url": "https://iptvlive-beta.vercel.app/dd-chandana-224/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-chhattisgarh.png",
         "group": "Back channel",
-        "name": "DD Chhattisgarh_226",
-        "url": "https://iptvlive-beta.vercel.app/dd-chhattisgarh-226/index.m3u8"
+        "name": "DD Chhattisgarh_225",
+        "url": "https://iptvlive-beta.vercel.app/dd-chhattisgarh-225/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-girnar.png",
         "group": "Back channel",
-        "name": "DD Girnar_227",
-        "url": "https://iptvlive-beta.vercel.app/dd-girnar-227/index.m3u8"
+        "name": "DD Girnar_226",
+        "url": "https://iptvlive-beta.vercel.app/dd-girnar-226/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-goa.png",
         "group": "Back channel",
-        "name": "DD Goa_228",
-        "url": "https://iptvlive-beta.vercel.app/dd-goa-228/index.m3u8"
+        "name": "DD Goa_227",
+        "url": "https://iptvlive-beta.vercel.app/dd-goa-227/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-haryana.png",
         "group": "Back channel",
-        "name": "DD Haryana_229",
-        "url": "https://iptvlive-beta.vercel.app/dd-haryana-229/index.m3u8"
+        "name": "DD Haryana_228",
+        "url": "https://iptvlive-beta.vercel.app/dd-haryana-228/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-himachal-pradesh.png",
         "group": "Back channel",
-        "name": "DD Himachal Pradesh_230",
-        "url": "https://iptvlive-beta.vercel.app/dd-himachal-pradesh-230/index.m3u8"
+        "name": "DD Himachal Pradesh_229",
+        "url": "https://iptvlive-beta.vercel.app/dd-himachal-pradesh-229/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-jharkhand.png",
         "group": "Back channel",
-        "name": "DD Jharkhand_231",
-        "url": "https://iptvlive-beta.vercel.app/dd-jharkhand-231/index.m3u8"
+        "name": "DD Jharkhand_230",
+        "url": "https://iptvlive-beta.vercel.app/dd-jharkhand-230/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-kashir.png",
         "group": "Back channel",
-        "name": "DD Kashir_232",
-        "url": "https://iptvlive-beta.vercel.app/dd-kashir-232/index.m3u8"
+        "name": "DD Kashir_231",
+        "url": "https://iptvlive-beta.vercel.app/dd-kashir-231/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-madhya-pradesh.png",
+        "group": "Back channel",
+        "name": "DD Madhya Pradesh_232",
+        "url": "https://iptvlive-beta.vercel.app/dd-madhya-pradesh-232/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-madhya-pradesh.png",
@@ -9426,16 +9468,16 @@
         "url": "https://iptvlive-beta.vercel.app/dd-madhya-pradesh-233/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-madhya-pradesh.png",
-        "group": "Back channel",
-        "name": "DD Madhya Pradesh_234",
-        "url": "https://iptvlive-beta.vercel.app/dd-madhya-pradesh-234/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-malayalam.png",
         "group": "Back channel",
-        "name": "DD Malayalam_235",
-        "url": "https://iptvlive-beta.vercel.app/dd-malayalam-235/index.m3u8"
+        "name": "DD Malayalam_234",
+        "url": "https://iptvlive-beta.vercel.app/dd-malayalam-234/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-odia.png",
+        "group": "Back channel",
+        "name": "DD Odia_235",
+        "url": "https://iptvlive-beta.vercel.app/dd-odia-235/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-odia.png",
@@ -9444,28 +9486,28 @@
         "url": "https://iptvlive-beta.vercel.app/dd-odia-236/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-odia.png",
-        "group": "Back channel",
-        "name": "DD Odia_237",
-        "url": "https://iptvlive-beta.vercel.app/dd-odia-237/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-punjabi.png",
         "group": "Back channel",
-        "name": "DD Punjabi_238",
-        "url": "https://iptvlive-beta.vercel.app/dd-punjabi-238/index.m3u8"
+        "name": "DD Punjabi_237",
+        "url": "https://iptvlive-beta.vercel.app/dd-punjabi-237/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-rajasthan.png",
         "group": "Back channel",
-        "name": "DD Rajasthan_239",
-        "url": "https://iptvlive-beta.vercel.app/dd-rajasthan-239/index.m3u8"
+        "name": "DD Rajasthan_238",
+        "url": "https://iptvlive-beta.vercel.app/dd-rajasthan-238/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sahyadri.png",
         "group": "Back channel",
-        "name": "DD Sahyadri_240",
-        "url": "https://iptvlive-beta.vercel.app/dd-sahyadri-240/index.m3u8"
+        "name": "DD Sahyadri_239",
+        "url": "https://iptvlive-beta.vercel.app/dd-sahyadri-239/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png",
+        "group": "Back channel",
+        "name": "DD Sports_240",
+        "url": "https://iptvlive-beta.vercel.app/dd-sports-240/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png",
@@ -9492,10 +9534,10 @@
         "url": "https://iptvlive-beta.vercel.app/dd-sports-244/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-sports-fb997548.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-tamil.png",
         "group": "Back channel",
-        "name": "DD Sports_245",
-        "url": "https://iptvlive-beta.vercel.app/dd-sports-245/index.m3u8"
+        "name": "DD Tamil_245",
+        "url": "https://iptvlive-beta.vercel.app/dd-tamil-245/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-tamil.png",
@@ -9504,28 +9546,28 @@
         "url": "https://iptvlive-beta.vercel.app/dd-tamil-246/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-tamil.png",
-        "group": "Back channel",
-        "name": "DD Tamil_247",
-        "url": "https://iptvlive-beta.vercel.app/dd-tamil-247/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-urdu.png",
         "group": "Back channel",
-        "name": "DD Urdu_248",
-        "url": "https://iptvlive-beta.vercel.app/dd-urdu-248/index.m3u8"
+        "name": "DD Urdu_247",
+        "url": "https://iptvlive-beta.vercel.app/dd-urdu-247/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-uttar-pradesh.png",
         "group": "Back channel",
-        "name": "DD Uttar Pradesh_249",
-        "url": "https://iptvlive-beta.vercel.app/dd-uttar-pradesh-249/index.m3u8"
+        "name": "DD Uttar Pradesh_248",
+        "url": "https://iptvlive-beta.vercel.app/dd-uttar-pradesh-248/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-uttarakhand.png",
         "group": "Back channel",
-        "name": "DD Uttarakhand_250",
-        "url": "https://iptvlive-beta.vercel.app/dd-uttarakhand-250/index.m3u8"
+        "name": "DD Uttarakhand_249",
+        "url": "https://iptvlive-beta.vercel.app/dd-uttarakhand-249/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-yadagiri.png",
+        "group": "Back channel",
+        "name": "DD Yadagiri_250",
+        "url": "https://iptvlive-beta.vercel.app/dd-yadagiri-250/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-yadagiri.png",
@@ -9534,22 +9576,22 @@
         "url": "https://iptvlive-beta.vercel.app/dd-yadagiri-251/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-yadagiri.png",
-        "group": "Back channel",
-        "name": "DD Yadagiri_252",
-        "url": "https://iptvlive-beta.vercel.app/dd-yadagiri-252/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deen-tv-576p.png",
         "group": "Back channel",
-        "name": "Deen TV_253",
-        "url": "https://iptvlive-beta.vercel.app/deen-tv-253/index.m3u8"
+        "name": "Deen TV_252",
+        "url": "https://iptvlive-beta.vercel.app/deen-tv-252/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/desi-channel.png",
         "group": "Back channel",
-        "name": "Desi Channel_258",
-        "url": "https://iptvlive-beta.vercel.app/desi-channel-258/index.m3u8"
+        "name": "Desi Channel_257",
+        "url": "https://iptvlive-beta.vercel.app/desi-channel-257/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhoom-music-576p-ba62bd030a.png",
+        "group": "Back channel",
+        "name": "Dhoom Music_258",
+        "url": "https://iptvlive-beta.vercel.app/dhoom-music-258/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhoom-music-576p-ba62bd030a.png",
@@ -9558,22 +9600,22 @@
         "url": "https://iptvlive-beta.vercel.app/dhoom-music-259/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhoom-music-576p-ba62bd030a.png",
-        "group": "Back channel",
-        "name": "Dhoom Music_260",
-        "url": "https://iptvlive-beta.vercel.app/dhoom-music-260/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/discover-pakistan.png",
         "group": "Back channel",
-        "name": "Discover Pakistan_261",
-        "url": "https://iptvlive-beta.vercel.app/discover-pakistan-261/index.m3u8"
+        "name": "Discover Pakistan_260",
+        "url": "https://iptvlive-beta.vercel.app/discover-pakistan-260/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/disney-channel-india.png",
         "group": "Back channel",
-        "name": "Disney Channel_262",
-        "url": "https://iptvlive-beta.vercel.app/disney-channel-262/index.m3u8"
+        "name": "Disney Channel_261",
+        "url": "https://iptvlive-beta.vercel.app/disney-channel-261/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/e24.png",
+        "group": "Back channel",
+        "name": "E24_262",
+        "url": "https://iptvlive-beta.vercel.app/e24-262/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/e24.png",
@@ -9582,16 +9624,16 @@
         "url": "https://iptvlive-beta.vercel.app/e24-263/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/e24.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekushey-tv-d9479035b4.png",
         "group": "Back channel",
-        "name": "E24_264",
-        "url": "https://iptvlive-beta.vercel.app/e24-264/index.m3u8"
+        "name": "Ekushey TV_265",
+        "url": "https://iptvlive-beta.vercel.app/ekushey-tv-265/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekushey-tv-d9479035b4.png",
         "group": "Back channel",
-        "name": "Ekushey TV_266",
-        "url": "https://iptvlive-beta.vercel.app/ekushey-tv-266/index.m3u8"
+        "name": "Ekushey TV_267",
+        "url": "https://iptvlive-beta.vercel.app/ekushey-tv-267/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekushey-tv-d9479035b4.png",
@@ -9600,16 +9642,16 @@
         "url": "https://iptvlive-beta.vercel.app/ekushey-tv-268/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekushey-tv-d9479035b4.png",
-        "group": "Back channel",
-        "name": "Ekushey TV_269",
-        "url": "https://iptvlive-beta.vercel.app/ekushey-tv-269/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter-tv.png",
         "group": "Back channel",
-        "name": "Enter TV_270",
-        "url": "https://iptvlive-beta.vercel.app/enter-tv-270/index.m3u8"
+        "name": "Enter TV_269",
+        "url": "https://iptvlive-beta.vercel.app/enter-tv-269/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png",
+        "group": "Back channel",
+        "name": "Enterr10 Bangla_270",
+        "url": "https://iptvlive-beta.vercel.app/enterr10-bangla-270/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png",
@@ -9624,10 +9666,10 @@
         "url": "https://iptvlive-beta.vercel.app/enterr10-bangla-272/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bharat.png",
         "group": "Back channel",
-        "name": "Enterr10 Bangla_273",
-        "url": "https://iptvlive-beta.vercel.app/enterr10-bangla-273/index.m3u8"
+        "name": "Epic Bharat_273",
+        "url": "https://iptvlive-beta.vercel.app/epic-bharat-273/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bharat.png",
@@ -9636,22 +9678,22 @@
         "url": "https://iptvlive-beta.vercel.app/epic-bharat-274/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bharat.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bhojpuri.png",
         "group": "Back channel",
-        "name": "Epic Bharat_275",
-        "url": "https://iptvlive-beta.vercel.app/epic-bharat-275/index.m3u8"
+        "name": "Epic Bhojpuri_275",
+        "url": "https://iptvlive-beta.vercel.app/epic-bhojpuri-275/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bhojpuri.png",
         "group": "Back channel",
-        "name": "Epic Bhojpuri_276",
-        "url": "https://iptvlive-beta.vercel.app/epic-bhojpuri-276/index.m3u8"
+        "name": "Epic Bhojpuri Digital_276",
+        "url": "https://iptvlive-beta.vercel.app/epic-bhojpuri-digital-276/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-bhojpuri.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-music.png",
         "group": "Back channel",
-        "name": "Epic Bhojpuri Digital_277",
-        "url": "https://iptvlive-beta.vercel.app/epic-bhojpuri-digital-277/index.m3u8"
+        "name": "Epic Music_277",
+        "url": "https://iptvlive-beta.vercel.app/epic-music-277/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-music.png",
@@ -9684,10 +9726,10 @@
         "url": "https://iptvlive-beta.vercel.app/epic-music-282/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-music.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn.png",
         "group": "Back channel",
-        "name": "Epic Music_283",
-        "url": "https://iptvlive-beta.vercel.app/epic-music-283/index.m3u8"
+        "name": "ESPN_283",
+        "url": "https://iptvlive-beta.vercel.app/espn-283/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn.png",
@@ -9702,10 +9744,10 @@
         "url": "https://iptvlive-beta.vercel.app/espn-285/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espn.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fakt-marathi.png",
         "group": "Back channel",
-        "name": "ESPN_286",
-        "url": "https://iptvlive-beta.vercel.app/espn-286/index.m3u8"
+        "name": "Fakt Marathi_288",
+        "url": "https://iptvlive-beta.vercel.app/fakt-marathi-288/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fakt-marathi.png",
@@ -9714,10 +9756,10 @@
         "url": "https://iptvlive-beta.vercel.app/fakt-marathi-289/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fakt-marathi.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
         "group": "Back channel",
-        "name": "Fakt Marathi_290",
-        "url": "https://iptvlive-beta.vercel.app/fakt-marathi-290/index.m3u8"
+        "name": "G TV_291",
+        "url": "https://iptvlive-beta.vercel.app/g-tv-291/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
@@ -9732,10 +9774,10 @@
         "url": "https://iptvlive-beta.vercel.app/g-tv-293/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/gangaur-tv.png",
         "group": "Back channel",
-        "name": "G TV_294",
-        "url": "https://iptvlive-beta.vercel.app/g-tv-294/index.m3u8"
+        "name": "Gangaur TV_294",
+        "url": "https://iptvlive-beta.vercel.app/gangaur-tv-294/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/gangaur-tv.png",
@@ -9744,10 +9786,10 @@
         "url": "https://iptvlive-beta.vercel.app/gangaur-tv-295/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/gangaur-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines.png",
         "group": "Back channel",
-        "name": "Gangaur TV_296",
-        "url": "https://iptvlive-beta.vercel.app/gangaur-tv-296/index.m3u8"
+        "name": "Goldmines_297",
+        "url": "https://iptvlive-beta.vercel.app/goldmines-297/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines.png",
@@ -9762,16 +9804,16 @@
         "url": "https://iptvlive-beta.vercel.app/goldmines-299/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines.png",
-        "group": "Back channel",
-        "name": "Goldmines_300",
-        "url": "https://iptvlive-beta.vercel.app/goldmines-300/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-action.png",
         "group": "Back channel",
-        "name": "Goldmines Action_301",
-        "url": "https://iptvlive-beta.vercel.app/goldmines-action-301/index.m3u8"
+        "name": "Goldmines Action_300",
+        "url": "https://iptvlive-beta.vercel.app/goldmines-action-300/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-bollywood.png",
+        "group": "Back channel",
+        "name": "Goldmines Bollywood_301",
+        "url": "https://iptvlive-beta.vercel.app/goldmines-bollywood-301/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-bollywood.png",
@@ -9780,10 +9822,10 @@
         "url": "https://iptvlive-beta.vercel.app/goldmines-bollywood-302/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-bollywood.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-movies.png",
         "group": "Back channel",
-        "name": "Goldmines Bollywood_303",
-        "url": "https://iptvlive-beta.vercel.app/goldmines-bollywood-303/index.m3u8"
+        "name": "Goldmines Movies_303",
+        "url": "https://iptvlive-beta.vercel.app/goldmines-movies-303/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-movies.png",
@@ -9798,22 +9840,22 @@
         "url": "https://iptvlive-beta.vercel.app/goldmines-movies-305/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/goldmines-movies.png",
-        "group": "Back channel",
-        "name": "Goldmines Movies_306",
-        "url": "https://iptvlive-beta.vercel.app/goldmines-movies-306/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/gtc-punjabi.png",
         "group": "Back channel",
-        "name": "GTC Punjabi_307",
-        "url": "https://iptvlive-beta.vercel.app/gtc-punjabi-307/index.m3u8"
+        "name": "GTC Punjabi_306",
+        "url": "https://iptvlive-beta.vercel.app/gtc-punjabi-306/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-masala.png",
         "group": "Back channel",
-        "name": "HUM Masala_309",
-        "url": "https://iptvlive-beta.vercel.app/hum-masala-309/index.m3u8"
+        "name": "HUM Masala_308",
+        "url": "https://iptvlive-beta.vercel.app/hum-masala-308/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-tv.png",
+        "group": "Back channel",
+        "name": "Hum TV_309",
+        "url": "https://iptvlive-beta.vercel.app/hum-tv-309/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-tv.png",
@@ -9822,10 +9864,10 @@
         "url": "https://iptvlive-beta.vercel.app/hum-tv-310/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/insync.png",
         "group": "Back channel",
-        "name": "Hum TV_311",
-        "url": "https://iptvlive-beta.vercel.app/hum-tv-311/index.m3u8"
+        "name": "Insync_311",
+        "url": "https://iptvlive-beta.vercel.app/insync-311/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/insync.png",
@@ -9834,34 +9876,34 @@
         "url": "https://iptvlive-beta.vercel.app/insync-312/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/insync.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/iqra-bangla.png",
         "group": "Back channel",
-        "name": "Insync_313",
-        "url": "https://iptvlive-beta.vercel.app/insync-313/index.m3u8"
+        "name": "Iqra Bangla_313",
+        "url": "https://iptvlive-beta.vercel.app/iqra-bangla-313/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/iqra-bangla.png",
         "group": "Back channel",
-        "name": "Iqra Bangla_314",
-        "url": "https://iptvlive-beta.vercel.app/iqra-bangla-314/index.m3u8"
-    },
-    {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/iqra-bangla.png",
-        "group": "Back channel",
-        "name": "Iqra Bangla_316",
-        "url": "https://iptvlive-beta.vercel.app/iqra-bangla-316/index.m3u8"
+        "name": "Iqra Bangla_315",
+        "url": "https://iptvlive-beta.vercel.app/iqra-bangla-315/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/islam-channel-bangla.png",
         "group": "Back channel",
-        "name": "Islam Channel Bangla_317",
-        "url": "https://iptvlive-beta.vercel.app/islam-channel-bangla-317/index.m3u8"
+        "name": "Islam Channel Bangla_316",
+        "url": "https://iptvlive-beta.vercel.app/islam-channel-bangla-316/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ja-tv.png",
         "group": "Back channel",
-        "name": "JA TV_318",
-        "url": "https://iptvlive-beta.vercel.app/ja-tv-318/index.m3u8"
+        "name": "JA TV_317",
+        "url": "https://iptvlive-beta.vercel.app/ja-tv-317/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jago-news-24.png",
+        "group": "Back channel",
+        "name": "Jago News 24_318",
+        "url": "https://iptvlive-beta.vercel.app/jago-news-24-318/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jago-news-24.png",
@@ -9870,34 +9912,34 @@
         "url": "https://iptvlive-beta.vercel.app/jago-news-24-319/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jago-news-24.png",
-        "group": "Back channel",
-        "name": "Jago News 24_320",
-        "url": "https://iptvlive-beta.vercel.app/jago-news-24-320/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jaihind-tv.png",
         "group": "Back channel",
-        "name": "Jaihind TV_321",
-        "url": "https://iptvlive-beta.vercel.app/jaihind-tv-321/index.m3u8"
+        "name": "Jaihind TV_320",
+        "url": "https://iptvlive-beta.vercel.app/jaihind-tv-320/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jamuna-tv.png",
         "group": "Back channel",
-        "name": "Jamuna TV_323",
-        "url": "https://iptvlive-beta.vercel.app/jamuna-tv-323/index.m3u8"
+        "name": "Jamuna TV_322",
+        "url": "https://iptvlive-beta.vercel.app/jamuna-tv-322/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jonack.png",
         "group": "Back channel",
-        "name": "Jonack_324",
-        "url": "https://iptvlive-beta.vercel.app/jonack-324/index.m3u8"
+        "name": "Jonack_323",
+        "url": "https://iptvlive-beta.vercel.app/jonack-323/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kairali-tv.png",
         "group": "Back channel",
-        "name": "Kairali TV_325",
-        "url": "https://iptvlive-beta.vercel.app/kairali-tv-325/index.m3u8"
+        "name": "Kairali TV_324",
+        "url": "https://iptvlive-beta.vercel.app/kairali-tv-324/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kairali-we.png",
+        "group": "Back channel",
+        "name": "Kairali We_325",
+        "url": "https://iptvlive-beta.vercel.app/kairali-we-325/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kairali-we.png",
@@ -9906,16 +9948,16 @@
         "url": "https://iptvlive-beta.vercel.app/kairali-we-326/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kairali-we.png",
-        "group": "Back channel",
-        "name": "Kairali We_327",
-        "url": "https://iptvlive-beta.vercel.app/kairali-we-327/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kalaignar-murasu.png",
         "group": "Back channel",
-        "name": "Kalaignar Murasu_328",
-        "url": "https://iptvlive-beta.vercel.app/kalaignar-murasu-328/index.m3u8"
+        "name": "Kalaignar Murasu_327",
+        "url": "https://iptvlive-beta.vercel.app/kalaignar-murasu-327/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kappa-tv.png",
+        "group": "Back channel",
+        "name": "Kappa TV (Music)_328",
+        "url": "https://iptvlive-beta.vercel.app/kappa-tv-music-328/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kappa-tv.png",
@@ -9924,34 +9966,34 @@
         "url": "https://iptvlive-beta.vercel.app/kappa-tv-music-329/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kappa-tv.png",
-        "group": "Back channel",
-        "name": "Kappa TV (Music)_330",
-        "url": "https://iptvlive-beta.vercel.app/kappa-tv-music-330/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/kerala-vision.png",
         "group": "Back channel",
-        "name": "Kerala Vision_331",
-        "url": "https://iptvlive-beta.vercel.app/kerala-vision-331/index.m3u8"
+        "name": "Kerala Vision_330",
+        "url": "https://iptvlive-beta.vercel.app/kerala-vision-330/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ktv-bangla.png",
         "group": "Back channel",
-        "name": "KTV Bangla_332",
-        "url": "https://iptvlive-beta.vercel.app/ktv-bangla-332/index.m3u8"
+        "name": "KTV Bangla_331",
+        "url": "https://iptvlive-beta.vercel.app/ktv-bangla-331/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png",
         "group": "Back channel",
-        "name": "Maasranga TV_333",
-        "url": "https://iptvlive-beta.vercel.app/maasranga-tv-333/index.m3u8"
+        "name": "Maasranga TV_332",
+        "url": "https://iptvlive-beta.vercel.app/maasranga-tv-332/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maha-movie.png",
         "group": "Back channel",
-        "name": "Maha Movie_335",
-        "url": "https://iptvlive-beta.vercel.app/maha-movie-335/index.m3u8"
+        "name": "Maha Movie_334",
+        "url": "https://iptvlive-beta.vercel.app/maha-movie-334/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mahaa-max.png",
+        "group": "Back channel",
+        "name": "Mahaa Max_335",
+        "url": "https://iptvlive-beta.vercel.app/mahaa-max-335/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mahaa-max.png",
@@ -9960,10 +10002,10 @@
         "url": "https://iptvlive-beta.vercel.app/mahaa-max-336/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mahaa-max.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/makkah-tv.png",
         "group": "Back channel",
-        "name": "Mahaa Max_337",
-        "url": "https://iptvlive-beta.vercel.app/mahaa-max-337/index.m3u8"
+        "name": "Makkah TV_337",
+        "url": "https://iptvlive-beta.vercel.app/makkah-tv-337/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/makkah-tv.png",
@@ -9972,10 +10014,10 @@
         "url": "https://iptvlive-beta.vercel.app/makkah-tv-338/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/makkah-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-grand.png",
         "group": "Back channel",
-        "name": "Makkah TV_339",
-        "url": "https://iptvlive-beta.vercel.app/makkah-tv-339/index.m3u8"
+        "name": "Manoranjan Grand_339",
+        "url": "https://iptvlive-beta.vercel.app/manoranjan-grand-339/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-grand.png",
@@ -9984,10 +10026,10 @@
         "url": "https://iptvlive-beta.vercel.app/manoranjan-grand-340/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-grand.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-movies-576p-96091e62b1.png",
         "group": "Back channel",
-        "name": "Manoranjan Grand_341",
-        "url": "https://iptvlive-beta.vercel.app/manoranjan-grand-341/index.m3u8"
+        "name": "Manoranjan Movies_341",
+        "url": "https://iptvlive-beta.vercel.app/manoranjan-movies-341/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-movies-576p-96091e62b1.png",
@@ -9996,16 +10038,16 @@
         "url": "https://iptvlive-beta.vercel.app/manoranjan-movies-342/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-movies-576p-96091e62b1.png",
-        "group": "Back channel",
-        "name": "Manoranjan Movies_343",
-        "url": "https://iptvlive-beta.vercel.app/manoranjan-movies-343/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-prime.png",
         "group": "Back channel",
-        "name": "Manoranjan Prime_344",
-        "url": "https://iptvlive-beta.vercel.app/manoranjan-prime-344/index.m3u8"
+        "name": "Manoranjan Prime_343",
+        "url": "https://iptvlive-beta.vercel.app/manoranjan-prime-343/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-tv.png",
+        "group": "Back channel",
+        "name": "Manoranjan TV_344",
+        "url": "https://iptvlive-beta.vercel.app/manoranjan-tv-344/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-tv.png",
@@ -10026,16 +10068,16 @@
         "url": "https://iptvlive-beta.vercel.app/manoranjan-tv-347/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/manoranjan-tv.png",
-        "group": "Back channel",
-        "name": "Manoranjan TV_348",
-        "url": "https://iptvlive-beta.vercel.app/manoranjan-tv-348/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/matri-bhumi-tv.png",
         "group": "Back channel",
-        "name": "Matribhumi TV_349",
-        "url": "https://iptvlive-beta.vercel.app/matribhumi-tv-349/index.m3u8"
+        "name": "Matribhumi TV_348",
+        "url": "https://iptvlive-beta.vercel.app/matribhumi-tv-348/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mazhavil-manorama.png",
+        "group": "Back channel",
+        "name": "Mazhavil Manorama_349",
+        "url": "https://iptvlive-beta.vercel.app/mazhavil-manorama-349/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mazhavil-manorama.png",
@@ -10068,28 +10110,28 @@
         "url": "https://iptvlive-beta.vercel.app/mazhavil-manorama-354/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mazhavil-manorama.png",
-        "group": "Back channel",
-        "name": "Mazhavil Manorama_355",
-        "url": "https://iptvlive-beta.vercel.app/mazhavil-manorama-355/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/me-tv.png",
         "group": "Back channel",
-        "name": "ME TV_356",
-        "url": "https://iptvlive-beta.vercel.app/me-tv-356/index.m3u8"
+        "name": "ME TV_355",
+        "url": "https://iptvlive-beta.vercel.app/me-tv-355/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/medina-live.png",
         "group": "Back channel",
-        "name": "Medina Live_358",
-        "url": "https://iptvlive-beta.vercel.app/medina-live-358/index.m3u8"
+        "name": "Medina Live_357",
+        "url": "https://iptvlive-beta.vercel.app/medina-live-357/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mh-one.png",
         "group": "Back channel",
-        "name": "MH One_359",
-        "url": "https://iptvlive-beta.vercel.app/mh-one-359/index.m3u8"
+        "name": "MH One_358",
+        "url": "https://iptvlive-beta.vercel.app/mh-one-358/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mh-one-dil-se.png",
+        "group": "Back channel",
+        "name": "MH One Dil Se_359",
+        "url": "https://iptvlive-beta.vercel.app/mh-one-dil-se-359/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mh-one-dil-se.png",
@@ -10098,52 +10140,52 @@
         "url": "https://iptvlive-beta.vercel.app/mh-one-dil-se-360/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mh-one-dil-se.png",
-        "group": "Back channel",
-        "name": "MH One Dil Se_361",
-        "url": "https://iptvlive-beta.vercel.app/mh-one-dil-se-361/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mh-one-movies.png",
         "group": "Back channel",
-        "name": "MH One Movies_362",
-        "url": "https://iptvlive-beta.vercel.app/mh-one-movies-362/index.m3u8"
+        "name": "MH One Movies_361",
+        "url": "https://iptvlive-beta.vercel.app/mh-one-movies-361/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mk-six.png",
         "group": "Back channel",
-        "name": "MK Six_363",
-        "url": "https://iptvlive-beta.vercel.app/mk-six-363/index.m3u8"
+        "name": "MK Six_362",
+        "url": "https://iptvlive-beta.vercel.app/mk-six-362/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mntv-tamil.png",
         "group": "Back channel",
-        "name": "MNTV (Tamil)_364",
-        "url": "https://iptvlive-beta.vercel.app/mntv-tamil-364/index.m3u8"
+        "name": "MNTV (Tamil)_363",
+        "url": "https://iptvlive-beta.vercel.app/mntv-tamil-363/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mohona-tv-a1da8879e5.png",
         "group": "Back channel",
-        "name": "Mohona TV_365",
-        "url": "https://iptvlive-beta.vercel.app/mohona-tv-365/index.m3u8"
+        "name": "Mohona TV_364",
+        "url": "https://iptvlive-beta.vercel.app/mohona-tv-364/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mon-bangla-4a53249503.png",
         "group": "Back channel",
-        "name": "Mon Bangla_366",
-        "url": "https://iptvlive-beta.vercel.app/mon-bangla-366/index.m3u8"
+        "name": "Mon Bangla_365",
+        "url": "https://iptvlive-beta.vercel.app/mon-bangla-365/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movie-bangla.png",
         "group": "Back channel",
-        "name": "Movie Bangla_367",
-        "url": "https://iptvlive-beta.vercel.app/movie-bangla-367/index.m3u8"
+        "name": "Movie Bangla_366",
+        "url": "https://iptvlive-beta.vercel.app/movie-bangla-366/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movies-now.png",
         "group": "Back channel",
-        "name": "Movies Now_370",
-        "url": "https://iptvlive-beta.vercel.app/movies-now-370/index.m3u8"
+        "name": "Movies Now_369",
+        "url": "https://iptvlive-beta.vercel.app/movies-now-369/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png",
+        "group": "Back channel",
+        "name": "Music India_370",
+        "url": "https://iptvlive-beta.vercel.app/music-india-370/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png",
@@ -10158,28 +10200,28 @@
         "url": "https://iptvlive-beta.vercel.app/music-india-372/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/music-india.png",
-        "group": "Back channel",
-        "name": "Music India_373",
-        "url": "https://iptvlive-beta.vercel.app/music-india-373/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/my-tv.png",
         "group": "Back channel",
-        "name": "My TV_375",
-        "url": "https://iptvlive-beta.vercel.app/my-tv-375/index.m3u8"
+        "name": "My TV_374",
+        "url": "https://iptvlive-beta.vercel.app/my-tv-374/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nagorik-tv-90b5d16aaf.png",
         "group": "Back channel",
-        "name": "Nagorik TV_376",
-        "url": "https://iptvlive-beta.vercel.app/nagorik-tv-376/index.m3u8"
+        "name": "Nagorik TV_375",
+        "url": "https://iptvlive-beta.vercel.app/nagorik-tv-375/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nepal-1.png",
         "group": "Back channel",
-        "name": "Nepal 1_378",
-        "url": "https://iptvlive-beta.vercel.app/nepal-1-378/index.m3u8"
+        "name": "Nepal 1_377",
+        "url": "https://iptvlive-beta.vercel.app/nepal-1-377/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/news-24.png",
+        "group": "Back channel",
+        "name": "News 24_378",
+        "url": "https://iptvlive-beta.vercel.app/news-24-378/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/news-24.png",
@@ -10188,10 +10230,10 @@
         "url": "https://iptvlive-beta.vercel.app/news-24-379/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/news-24.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyflix.png",
         "group": "Back channel",
-        "name": "News 24_380",
-        "url": "https://iptvlive-beta.vercel.app/news-24-380/index.m3u8"
+        "name": "NH BollyFlix_380",
+        "url": "https://iptvlive-beta.vercel.app/nh-bollyflix-380/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyflix.png",
@@ -10206,10 +10248,10 @@
         "url": "https://iptvlive-beta.vercel.app/nh-bollyflix-382/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyflix.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyraga.png",
         "group": "Back channel",
-        "name": "NH BollyFlix_383",
-        "url": "https://iptvlive-beta.vercel.app/nh-bollyflix-383/index.m3u8"
+        "name": "NH BollyRaga_383",
+        "url": "https://iptvlive-beta.vercel.app/nh-bollyraga-383/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyraga.png",
@@ -10218,16 +10260,16 @@
         "url": "https://iptvlive-beta.vercel.app/nh-bollyraga-384/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nh-bollyraga.png",
-        "group": "Back channel",
-        "name": "NH BollyRaga_385",
-        "url": "https://iptvlive-beta.vercel.app/nh-bollyraga-385/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nrb-tv.png",
         "group": "Back channel",
-        "name": "NRB TV_386",
-        "url": "https://iptvlive-beta.vercel.app/nrb-tv-386/index.m3u8"
+        "name": "NRB TV_385",
+        "url": "https://iptvlive-beta.vercel.app/nrb-tv-385/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv.png",
+        "group": "Back channel",
+        "name": "NTV_386",
+        "url": "https://iptvlive-beta.vercel.app/ntv-386/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv.png",
@@ -10236,46 +10278,46 @@
         "url": "https://iptvlive-beta.vercel.app/ntv-387/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv.png",
-        "group": "Back channel",
-        "name": "NTV_388",
-        "url": "https://iptvlive-beta.vercel.app/ntv-388/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv-europe.png",
         "group": "Back channel",
-        "name": "NTV Europe_389",
-        "url": "https://iptvlive-beta.vercel.app/ntv-europe-389/index.m3u8"
+        "name": "NTV Europe_388",
+        "url": "https://iptvlive-beta.vercel.app/ntv-europe-388/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oli-tv-india-b4a7917c53.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oli-tv.png",
         "group": "Back channel",
-        "name": "Oli TV_390",
-        "url": "https://iptvlive-beta.vercel.app/oli-tv-390/index.m3u8"
+        "name": "Oli TV_389",
+        "url": "https://iptvlive-beta.vercel.app/oli-tv-389/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oscar-movies-bhojpuri.png",
         "group": "Back channel",
-        "name": "Oscar Movies Bhojpuri_391",
-        "url": "https://iptvlive-beta.vercel.app/oscar-movies-bhojpuri-391/index.m3u8"
+        "name": "Oscar Movies Bhojpuri_390",
+        "url": "https://iptvlive-beta.vercel.app/oscar-movies-bhojpuri-390/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pasand-tv.png",
         "group": "Back channel",
-        "name": "Pasand TV_392",
-        "url": "https://iptvlive-beta.vercel.app/pasand-tv-392/index.m3u8"
+        "name": "Pasand TV_391",
+        "url": "https://iptvlive-beta.vercel.app/pasand-tv-391/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/peace-tv-bangla.png",
         "group": "Back channel",
-        "name": "Peace TV Bangla_393",
-        "url": "https://iptvlive-beta.vercel.app/peace-tv-bangla-393/index.m3u8"
+        "name": "Peace TV Bangla_392",
+        "url": "https://iptvlive-beta.vercel.app/peace-tv-bangla-392/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pear-tv.png",
         "group": "Back channel",
-        "name": "Pear TV_394",
-        "url": "https://iptvlive-beta.vercel.app/pear-tv-394/index.m3u8"
+        "name": "Pear TV_393",
+        "url": "https://iptvlive-beta.vercel.app/pear-tv-393/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-tv.png",
+        "group": "Back channel",
+        "name": "Pitaara_394",
+        "url": "https://iptvlive-beta.vercel.app/pitaara-394/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-tv.png",
@@ -10314,10 +10356,10 @@
         "url": "https://iptvlive-beta.vercel.app/pitaara-400/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-comedy.png",
         "group": "Back channel",
-        "name": "Pitaara_401",
-        "url": "https://iptvlive-beta.vercel.app/pitaara-401/index.m3u8"
+        "name": "Pitaara Comedy_401",
+        "url": "https://iptvlive-beta.vercel.app/pitaara-comedy-401/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-comedy.png",
@@ -10332,16 +10374,16 @@
         "url": "https://iptvlive-beta.vercel.app/pitaara-comedy-403/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pitaara-comedy.png",
-        "group": "Back channel",
-        "name": "Pitaara Comedy_404",
-        "url": "https://iptvlive-beta.vercel.app/pitaara-comedy-404/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pocket-films.png",
         "group": "Back channel",
-        "name": "Pocket Films_405",
-        "url": "https://iptvlive-beta.vercel.app/pocket-films-405/index.m3u8"
+        "name": "Pocket Films_404",
+        "url": "https://iptvlive-beta.vercel.app/pocket-films-404/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/polimer-tv.png",
+        "group": "Back channel",
+        "name": "Polimer TV_405",
+        "url": "https://iptvlive-beta.vercel.app/polimer-tv-405/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/polimer-tv.png",
@@ -10350,16 +10392,16 @@
         "url": "https://iptvlive-beta.vercel.app/polimer-tv-406/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/polimer-tv.png",
-        "group": "Back channel",
-        "name": "Polimer TV_407",
-        "url": "https://iptvlive-beta.vercel.app/polimer-tv-407/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-chakde.png",
         "group": "Back channel",
-        "name": "PTC Chakde_408",
-        "url": "https://iptvlive-beta.vercel.app/ptc-chakde-408/index.m3u8"
+        "name": "PTC Chakde_407",
+        "url": "https://iptvlive-beta.vercel.app/ptc-chakde-407/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-music.png",
+        "group": "Back channel",
+        "name": "PTC Music_408",
+        "url": "https://iptvlive-beta.vercel.app/ptc-music-408/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-music.png",
@@ -10380,10 +10422,10 @@
         "url": "https://iptvlive-beta.vercel.app/ptc-music-411/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-music.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi.png",
         "group": "Back channel",
-        "name": "PTC Music_412",
-        "url": "https://iptvlive-beta.vercel.app/ptc-music-412/index.m3u8"
+        "name": "PTC Punjabi_412",
+        "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-412/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi.png",
@@ -10398,10 +10440,10 @@
         "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-414/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi-gold.png",
         "group": "Back channel",
-        "name": "PTC Punjabi_415",
-        "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-415/index.m3u8"
+        "name": "PTC Punjabi Gold_415",
+        "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-gold-415/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi-gold.png",
@@ -10410,16 +10452,16 @@
         "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-gold-416/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptc-punjabi-gold.png",
-        "group": "Back channel",
-        "name": "PTC Punjabi Gold_417",
-        "url": "https://iptvlive-beta.vercel.app/ptc-punjabi-gold-417/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/public-movies.png",
         "group": "Back channel",
-        "name": "Public Movies_418",
-        "url": "https://iptvlive-beta.vercel.app/public-movies-418/index.m3u8"
+        "name": "Public Movies_417",
+        "url": "https://iptvlive-beta.vercel.app/public-movies-417/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/public-music.png",
+        "group": "Back channel",
+        "name": "Public Music_418",
+        "url": "https://iptvlive-beta.vercel.app/public-music-418/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/public-music.png",
@@ -10428,16 +10470,16 @@
         "url": "https://iptvlive-beta.vercel.app/public-music-419/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/public-music.png",
-        "group": "Back channel",
-        "name": "Public Music_420",
-        "url": "https://iptvlive-beta.vercel.app/public-music-420/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pulari-tv.png",
         "group": "Back channel",
-        "name": "Pulari TV_421",
-        "url": "https://iptvlive-beta.vercel.app/pulari-tv-421/index.m3u8"
+        "name": "Pulari TV_420",
+        "url": "https://iptvlive-beta.vercel.app/pulari-tv-420/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/punjabi-hits.png",
+        "group": "Back channel",
+        "name": "Punjabi Hits_421",
+        "url": "https://iptvlive-beta.vercel.app/punjabi-hits-421/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/punjabi-hits.png",
@@ -10446,22 +10488,22 @@
         "url": "https://iptvlive-beta.vercel.app/punjabi-hits-422/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/punjabi-hits.png",
-        "group": "Back channel",
-        "name": "Punjabi Hits_423",
-        "url": "https://iptvlive-beta.vercel.app/punjabi-hits-423/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/punjabi-shorts.png",
         "group": "Back channel",
-        "name": "Punjabi Shorts_424",
-        "url": "https://iptvlive-beta.vercel.app/punjabi-shorts-424/index.m3u8"
+        "name": "Punjabi Shorts_423",
+        "url": "https://iptvlive-beta.vercel.app/punjabi-shorts-423/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/punjabi-tv-9b4d7425b3.png",
         "group": "Back channel",
-        "name": "Punjabi TV_425",
-        "url": "https://iptvlive-beta.vercel.app/punjabi-tv-425/index.m3u8"
+        "name": "Punjabi TV_424",
+        "url": "https://iptvlive-beta.vercel.app/punjabi-tv-424/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/q-tv.png",
+        "group": "Back channel",
+        "name": "Q TV_425",
+        "url": "https://iptvlive-beta.vercel.app/q-tv-425/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/q-tv.png",
@@ -10476,16 +10518,16 @@
         "url": "https://iptvlive-beta.vercel.app/q-tv-427/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/q-tv.png",
-        "group": "Back channel",
-        "name": "Q TV_428",
-        "url": "https://iptvlive-beta.vercel.app/q-tv-428/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran-tv.png",
         "group": "Back channel",
-        "name": "Quran TV_429",
-        "url": "https://iptvlive-beta.vercel.app/quran-tv-429/index.m3u8"
+        "name": "Quran TV_428",
+        "url": "https://iptvlive-beta.vercel.app/quran-tv-428/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/r-plus-gold.png",
+        "group": "Back channel",
+        "name": "R Plus Gold_429",
+        "url": "https://iptvlive-beta.vercel.app/r-plus-gold-429/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/r-plus-gold.png",
@@ -10506,34 +10548,34 @@
         "url": "https://iptvlive-beta.vercel.app/r-plus-gold-432/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/r-plus-gold.png",
-        "group": "Back channel",
-        "name": "R Plus Gold_433",
-        "url": "https://iptvlive-beta.vercel.app/r-plus-gold-433/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/raj-musix-kannada.png",
         "group": "Back channel",
-        "name": "Raj Musix Kannada_434",
-        "url": "https://iptvlive-beta.vercel.app/raj-musix-kannada-434/index.m3u8"
+        "name": "Raj Musix Kannada_433",
+        "url": "https://iptvlive-beta.vercel.app/raj-musix-kannada-433/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/raj-musix-malayalam-64c7d5ce.png",
         "group": "Back channel",
-        "name": "Raj Musix Malayalam_435",
-        "url": "https://iptvlive-beta.vercel.app/raj-musix-malayalam-435/index.m3u8"
+        "name": "Raj Musix Malayalam_434",
+        "url": "https://iptvlive-beta.vercel.app/raj-musix-malayalam-434/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rajdhani-tv.png",
         "group": "Back channel",
-        "name": "Rajdhani TV_437",
-        "url": "https://iptvlive-beta.vercel.app/rajdhani-tv-437/index.m3u8"
+        "name": "Rajdhani TV_436",
+        "url": "https://iptvlive-beta.vercel.app/rajdhani-tv-436/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ramdhenu.png",
         "group": "Back channel",
-        "name": "Ramdhenu_438",
-        "url": "https://iptvlive-beta.vercel.app/ramdhenu-438/index.m3u8"
+        "name": "Ramdhenu_437",
+        "url": "https://iptvlive-beta.vercel.app/ramdhenu-437/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rengoni.png",
+        "group": "Back channel",
+        "name": "Rengoni_438",
+        "url": "https://iptvlive-beta.vercel.app/rengoni-438/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rengoni.png",
@@ -10548,10 +10590,10 @@
         "url": "https://iptvlive-beta.vercel.app/rengoni-440/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rengoni.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rongeen-tv.png",
         "group": "Back channel",
-        "name": "Rengoni_441",
-        "url": "https://iptvlive-beta.vercel.app/rengoni-441/index.m3u8"
+        "name": "Rongeen TV_441",
+        "url": "https://iptvlive-beta.vercel.app/rongeen-tv-441/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rongeen-tv.png",
@@ -10578,10 +10620,10 @@
         "url": "https://iptvlive-beta.vercel.app/rongeen-tv-445/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rongeen-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
         "group": "Back channel",
-        "name": "Rongeen TV_446",
-        "url": "https://iptvlive-beta.vercel.app/rongeen-tv-446/index.m3u8"
+        "name": "RTV_446",
+        "url": "https://iptvlive-beta.vercel.app/rtv-446/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
@@ -10592,14 +10634,14 @@
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
         "group": "Back channel",
-        "name": "RTV_448",
-        "url": "https://iptvlive-beta.vercel.app/rtv-448/index.m3u8"
+        "name": "RTV_449",
+        "url": "https://iptvlive-beta.vercel.app/rtv-449/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ruposhi-bangla.png",
         "group": "Back channel",
-        "name": "RTV_450",
-        "url": "https://iptvlive-beta.vercel.app/rtv-450/index.m3u8"
+        "name": "Ruposhi Bangla_451",
+        "url": "https://iptvlive-beta.vercel.app/ruposhi-bangla-451/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ruposhi-bangla.png",
@@ -10608,10 +10650,10 @@
         "url": "https://iptvlive-beta.vercel.app/ruposhi-bangla-452/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ruposhi-bangla.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sa-tv.png",
         "group": "Back channel",
-        "name": "Ruposhi Bangla_453",
-        "url": "https://iptvlive-beta.vercel.app/ruposhi-bangla-453/index.m3u8"
+        "name": "SA TV_453",
+        "url": "https://iptvlive-beta.vercel.app/sa-tv-453/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sa-tv.png",
@@ -10620,16 +10662,16 @@
         "url": "https://iptvlive-beta.vercel.app/sa-tv-454/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sa-tv.png",
-        "group": "Back channel",
-        "name": "SA TV_455",
-        "url": "https://iptvlive-beta.vercel.app/sa-tv-455/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sana-plus.png",
         "group": "Back channel",
-        "name": "Sana Plus_457",
-        "url": "https://iptvlive-beta.vercel.app/sana-plus-457/index.m3u8"
+        "name": "Sana Plus_456",
+        "url": "https://iptvlive-beta.vercel.app/sana-plus-456/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-64faf3c524.png",
+        "group": "Back channel",
+        "name": "Sananda_457",
+        "url": "https://iptvlive-beta.vercel.app/sananda-457/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-64faf3c524.png",
@@ -10638,10 +10680,10 @@
         "url": "https://iptvlive-beta.vercel.app/sananda-458/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-64faf3c524.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bangla.png",
         "group": "Back channel",
-        "name": "Sananda_459",
-        "url": "https://iptvlive-beta.vercel.app/sananda-459/index.m3u8"
+        "name": "Sangeet Bangla_459",
+        "url": "https://iptvlive-beta.vercel.app/sangeet-bangla-459/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bangla.png",
@@ -10656,10 +10698,10 @@
         "url": "https://iptvlive-beta.vercel.app/sangeet-bangla-461/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bangla.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bhojpuri.png",
         "group": "Back channel",
-        "name": "Sangeet Bangla_462",
-        "url": "https://iptvlive-beta.vercel.app/sangeet-bangla-462/index.m3u8"
+        "name": "Sangeet Bhojpuri_462",
+        "url": "https://iptvlive-beta.vercel.app/sangeet-bhojpuri-462/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bhojpuri.png",
@@ -10668,10 +10710,10 @@
         "url": "https://iptvlive-beta.vercel.app/sangeet-bhojpuri-463/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-bhojpuri.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-marathi.png",
         "group": "Back channel",
-        "name": "Sangeet Bhojpuri_464",
-        "url": "https://iptvlive-beta.vercel.app/sangeet-bhojpuri-464/index.m3u8"
+        "name": "Sangeet Marathi_464",
+        "url": "https://iptvlive-beta.vercel.app/sangeet-marathi-464/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-marathi.png",
@@ -10680,16 +10722,16 @@
         "url": "https://iptvlive-beta.vercel.app/sangeet-marathi-465/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sangeet-marathi.png",
-        "group": "Back channel",
-        "name": "Sangeet Marathi_466",
-        "url": "https://iptvlive-beta.vercel.app/sangeet-marathi-466/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shanson-tv-576p-3c01614e19.png",
         "group": "Back channel",
-        "name": "Shanson TV_467",
-        "url": "https://iptvlive-beta.vercel.app/shanson-tv-467/index.m3u8"
+        "name": "Shanson TV_466",
+        "url": "https://iptvlive-beta.vercel.app/shanson-tv-466/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-josh.png",
+        "group": "Back channel",
+        "name": "Shemaroo Josh_467",
+        "url": "https://iptvlive-beta.vercel.app/shemaroo-josh-467/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-josh.png",
@@ -10704,10 +10746,10 @@
         "url": "https://iptvlive-beta.vercel.app/shemaroo-josh-469/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-josh.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-tv.png",
         "group": "Back channel",
-        "name": "Shemaroo Josh_470",
-        "url": "https://iptvlive-beta.vercel.app/shemaroo-josh-470/index.m3u8"
+        "name": "Shemaroo TV_470",
+        "url": "https://iptvlive-beta.vercel.app/shemaroo-tv-470/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-tv.png",
@@ -10728,10 +10770,10 @@
         "url": "https://iptvlive-beta.vercel.app/shemaroo-tv-473/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-umang.png",
         "group": "Back channel",
-        "name": "Shemaroo TV_474",
-        "url": "https://iptvlive-beta.vercel.app/shemaroo-tv-474/index.m3u8"
+        "name": "Shemaroo Umang_474",
+        "url": "https://iptvlive-beta.vercel.app/shemaroo-umang-474/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-umang.png",
@@ -10746,10 +10788,10 @@
         "url": "https://iptvlive-beta.vercel.app/shemaroo-umang-476/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-umang.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shubh-cinema-tv.png",
         "group": "Back channel",
-        "name": "Shemaroo Umang_477",
-        "url": "https://iptvlive-beta.vercel.app/shemaroo-umang-477/index.m3u8"
+        "name": "Shubh Cinema TV_477",
+        "url": "https://iptvlive-beta.vercel.app/shubh-cinema-tv-477/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shubh-cinema-tv.png",
@@ -10764,10 +10806,10 @@
         "url": "https://iptvlive-beta.vercel.app/shubh-cinema-tv-479/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shubh-cinema-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
         "group": "Back channel",
-        "name": "Shubh Cinema TV_480",
-        "url": "https://iptvlive-beta.vercel.app/shubh-cinema-tv-480/index.m3u8"
+        "name": "Somoy TV_480",
+        "url": "https://iptvlive-beta.vercel.app/somoy-tv-480/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
@@ -10776,46 +10818,46 @@
         "url": "https://iptvlive-beta.vercel.app/somoy-tv-481/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
-        "group": "Back channel",
-        "name": "Somoy TV_482",
-        "url": "https://iptvlive-beta.vercel.app/somoy-tv-482/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/south-station.png",
         "group": "Back channel",
-        "name": "South Station_483",
-        "url": "https://iptvlive-beta.vercel.app/south-station-483/index.m3u8"
+        "name": "South Station_482",
+        "url": "https://iptvlive-beta.vercel.app/south-station-482/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/spondon.png",
         "group": "Back channel",
-        "name": "Spondon_484",
-        "url": "https://iptvlive-beta.vercel.app/spondon-484/index.m3u8"
+        "name": "Spondon_483",
+        "url": "https://iptvlive-beta.vercel.app/spondon-483/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/srk.png",
         "group": "Back channel",
-        "name": "SRK_486",
-        "url": "https://iptvlive-beta.vercel.app/srk-486/index.m3u8"
+        "name": "SRK_485",
+        "url": "https://iptvlive-beta.vercel.app/srk-485/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-sports-1-hindi.png",
         "group": "Back channel",
-        "name": "Star Sports 1 Hindi_487",
-        "url": "https://iptvlive-beta.vercel.app/star-sports-1-hindi-487/index.m3u8"
+        "name": "Star Sports 1 Hindi_486",
+        "url": "https://iptvlive-beta.vercel.app/star-sports-1-hindi-486/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/studio-one.png",
         "group": "Back channel",
-        "name": "Studio One+_488",
-        "url": "https://iptvlive-beta.vercel.app/studio-one-488/index.m3u8"
+        "name": "Studio One+_487",
+        "url": "https://iptvlive-beta.vercel.app/studio-one-487/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/studio-yuva.png",
         "group": "Back channel",
-        "name": "Studio Yuva_489",
-        "url": "https://iptvlive-beta.vercel.app/studio-yuva-489/index.m3u8"
+        "name": "Studio Yuva_488",
+        "url": "https://iptvlive-beta.vercel.app/studio-yuva-488/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tabbar-hits.png",
+        "group": "Back channel",
+        "name": "Tabbar Hits_489",
+        "url": "https://iptvlive-beta.vercel.app/tabbar-hits-489/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tabbar-hits.png",
@@ -10824,76 +10866,76 @@
         "url": "https://iptvlive-beta.vercel.app/tabbar-hits-490/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tabbar-hits.png",
-        "group": "Back channel",
-        "name": "Tabbar Hits_491",
-        "url": "https://iptvlive-beta.vercel.app/tabbar-hits-491/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/thalaa-tv.png",
         "group": "Back channel",
-        "name": "Thalaa TV_492",
-        "url": "https://iptvlive-beta.vercel.app/thalaa-tv-492/index.m3u8"
+        "name": "Thalaa TV_491",
+        "url": "https://iptvlive-beta.vercel.app/thalaa-tv-491/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/the-movie-club.png",
         "group": "Back channel",
-        "name": "The Movie Club_493",
-        "url": "https://iptvlive-beta.vercel.app/the-movie-club-493/index.m3u8"
+        "name": "The Movie Club_492",
+        "url": "https://iptvlive-beta.vercel.app/the-movie-club-492/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/thikana.png",
         "group": "Back channel",
-        "name": "Thikana TV_494",
-        "url": "https://iptvlive-beta.vercel.app/thikana-tv-494/index.m3u8"
+        "name": "Thikana TV_493",
+        "url": "https://iptvlive-beta.vercel.app/thikana-tv-493/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tolly-tv.png",
         "group": "Back channel",
-        "name": "Tolly TV_495",
-        "url": "https://iptvlive-beta.vercel.app/tolly-tv-495/index.m3u8"
+        "name": "Tolly TV_494",
+        "url": "https://iptvlive-beta.vercel.app/tolly-tv-494/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tunes-6-86e66d6033.png",
         "group": "Back channel",
-        "name": "Tunes 6_496",
-        "url": "https://iptvlive-beta.vercel.app/tunes-6-496/index.m3u8"
+        "name": "Tunes 6_495",
+        "url": "https://iptvlive-beta.vercel.app/tunes-6-495/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/turkmenistan-sport-714745951c.png",
         "group": "Back channel",
-        "name": "Türkmenistan Sport_497",
-        "url": "https://iptvlive-beta.vercel.app/t-rkmenistan-sport-497/index.m3u8"
+        "name": "Türkmenistan Sport_496",
+        "url": "https://iptvlive-beta.vercel.app/t-rkmenistan-sport-496/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ultimate-tv.png",
         "group": "Back channel",
-        "name": "Ultimate TV_498",
-        "url": "https://iptvlive-beta.vercel.app/ultimate-tv-498/index.m3u8"
+        "name": "Ultimate TV_497",
+        "url": "https://iptvlive-beta.vercel.app/ultimate-tv-497/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/utv-palakkad.png",
         "group": "Back channel",
-        "name": "UTV Palakkad_499",
-        "url": "https://iptvlive-beta.vercel.app/utv-palakkad-499/index.m3u8"
+        "name": "UTV Palakkad_498",
+        "url": "https://iptvlive-beta.vercel.app/utv-palakkad-498/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vaanavil-tv.png",
         "group": "Back channel",
-        "name": "Vaanavil TV_500",
-        "url": "https://iptvlive-beta.vercel.app/vaanavil-tv-500/index.m3u8"
+        "name": "Vaanavil TV_499",
+        "url": "https://iptvlive-beta.vercel.app/vaanavil-tv-499/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vanitha-tv.png",
         "group": "Back channel",
-        "name": "Vanitha TV_501",
-        "url": "https://iptvlive-beta.vercel.app/vanitha-tv-501/index.m3u8"
+        "name": "Vanitha TV_500",
+        "url": "https://iptvlive-beta.vercel.app/vanitha-tv-500/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vasanth-tv.png",
         "group": "Back channel",
-        "name": "Vasanth TV_502",
-        "url": "https://iptvlive-beta.vercel.app/vasanth-tv-502/index.m3u8"
+        "name": "Vasanth TV_501",
+        "url": "https://iptvlive-beta.vercel.app/vasanth-tv-501/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vendhar-tv.png",
+        "group": "Back channel",
+        "name": "Vendhar TV_502",
+        "url": "https://iptvlive-beta.vercel.app/vendhar-tv-502/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vendhar-tv.png",
@@ -10908,16 +10950,16 @@
         "url": "https://iptvlive-beta.vercel.app/vendhar-tv-504/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vendhar-tv.png",
-        "group": "Back channel",
-        "name": "Vendhar TV_505",
-        "url": "https://iptvlive-beta.vercel.app/vendhar-tv-505/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/yrf-music.png",
         "group": "Back channel",
-        "name": "YRF Music_507",
-        "url": "https://iptvlive-beta.vercel.app/yrf-music-507/index.m3u8"
+        "name": "YRF Music_506",
+        "url": "https://iptvlive-beta.vercel.app/yrf-music-506/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png",
+        "group": "Back channel",
+        "name": "Zee Bangla_507",
+        "url": "https://iptvlive-beta.vercel.app/zee-bangla-507/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png",
@@ -10944,22 +10986,22 @@
         "url": "https://iptvlive-beta.vercel.app/zee-bangla-511/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png",
-        "group": "Back channel",
-        "name": "Zee Bangla_512",
-        "url": "https://iptvlive-beta.vercel.app/zee-bangla-512/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-telugu.png",
         "group": "Back channel",
-        "name": "Zee Telugu_514",
-        "url": "https://iptvlive-beta.vercel.app/zee-telugu-514/index.m3u8"
+        "name": "Zee Telugu_513",
+        "url": "https://iptvlive-beta.vercel.app/zee-telugu-513/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-zee-tv-b659c984ad.png",
         "group": "Back channel",
-        "name": "Zee TV_515",
-        "url": "https://iptvlive-beta.vercel.app/zee-tv-515/index.m3u8"
+        "name": "Zee TV_514",
+        "url": "https://iptvlive-beta.vercel.app/zee-tv-514/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png",
+        "group": "Back channel",
+        "name": "Zoom_515",
+        "url": "https://iptvlive-beta.vercel.app/zoom-515/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png",
@@ -10974,82 +11016,82 @@
         "url": "https://iptvlive-beta.vercel.app/zoom-517/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png",
-        "group": "Back channel",
-        "name": "Zoom_518",
-        "url": "https://iptvlive-beta.vercel.app/zoom-518/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/pictures.png",
         "group": "Back channel",
-        "name": "&pictures HD_519",
-        "url": "https://iptvlive-beta.vercel.app/pictures-hd-519/index.m3u8"
+        "name": "&pictures HD_518",
+        "url": "https://iptvlive-beta.vercel.app/pictures-hd-518/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/tv.png",
         "group": "Back channel",
-        "name": "&TV_520",
-        "url": "https://iptvlive-beta.vercel.app/tv-520/index.m3u8"
+        "name": "&TV_519",
+        "url": "https://iptvlive-beta.vercel.app/tv-519/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/8xm.png",
         "group": "Back channel",
-        "name": "8XM_521",
-        "url": "https://iptvlive-beta.vercel.app/8xm-521/index.m3u8"
+        "name": "8XM_520",
+        "url": "https://iptvlive-beta.vercel.app/8xm-520/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-jhakaas.png",
         "group": "Back channel",
-        "name": "9X Jhakaas_523",
-        "url": "https://iptvlive-beta.vercel.app/9x-jhakaas-523/index.m3u8"
+        "name": "9X Jhakaas_522",
+        "url": "https://iptvlive-beta.vercel.app/9x-jhakaas-522/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9x-tashan.png",
         "group": "Back channel",
-        "name": "9X Tashan_524",
-        "url": "https://iptvlive-beta.vercel.app/9x-tashan-524/index.m3u8"
+        "name": "9X Tashan_523",
+        "url": "https://iptvlive-beta.vercel.app/9x-tashan-523/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/9xm.png",
         "group": "Back channel",
-        "name": "9XM_525",
-        "url": "https://iptvlive-beta.vercel.app/9xm-525/index.m3u8"
+        "name": "9XM_524",
+        "url": "https://iptvlive-beta.vercel.app/9xm-524/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png",
         "group": "Back channel",
-        "name": "Aakaash Aath_526",
-        "url": "https://iptvlive-beta.vercel.app/aakaash-aath-526/index.m3u8"
+        "name": "Aakaash Aath_525",
+        "url": "https://iptvlive-beta.vercel.app/aakaash-aath-525/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/amar-bangla.png",
         "group": "Back channel",
-        "name": "Amar Bangla_528",
-        "url": "https://iptvlive-beta.vercel.app/amar-bangla-528/index.m3u8"
+        "name": "Amar Bangla_527",
+        "url": "https://iptvlive-beta.vercel.app/amar-bangla-527/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png",
         "group": "Back channel",
-        "name": "Ananda TV_529",
-        "url": "https://iptvlive-beta.vercel.app/ananda-tv-529/index.m3u8"
+        "name": "Ananda TV_528",
+        "url": "https://iptvlive-beta.vercel.app/ananda-tv-528/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png",
         "group": "Back channel",
-        "name": "Asian TV_531",
-        "url": "https://iptvlive-beta.vercel.app/asian-tv-531/index.m3u8"
+        "name": "Asian TV_530",
+        "url": "https://iptvlive-beta.vercel.app/asian-tv-530/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla.png",
         "group": "Back channel",
-        "name": "ATN Bangla_532",
-        "url": "https://iptvlive-beta.vercel.app/atn-bangla-532/index.m3u8"
+        "name": "ATN Bangla_531",
+        "url": "https://iptvlive-beta.vercel.app/atn-bangla-531/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-bhojpuri.png",
         "group": "Back channel",
-        "name": "B4U Bhojpuri_533",
-        "url": "https://iptvlive-beta.vercel.app/b4u-bhojpuri-533/index.m3u8"
+        "name": "B4U Bhojpuri_532",
+        "url": "https://iptvlive-beta.vercel.app/b4u-bhojpuri-532/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
+        "group": "Back channel",
+        "name": "B4U Movies_534",
+        "url": "https://iptvlive-beta.vercel.app/b4u-movies-534/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
@@ -11058,10 +11100,10 @@
         "url": "https://iptvlive-beta.vercel.app/b4u-movies-535/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-movies.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
         "group": "Back channel",
-        "name": "B4U Movies_536",
-        "url": "https://iptvlive-beta.vercel.app/b4u-movies-536/index.m3u8"
+        "name": "B4U Music_536",
+        "url": "https://iptvlive-beta.vercel.app/b4u-music-536/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
@@ -11070,10 +11112,10 @@
         "url": "https://iptvlive-beta.vercel.app/b4u-music-537/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-music.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png",
         "group": "Back channel",
-        "name": "B4U Music_538",
-        "url": "https://iptvlive-beta.vercel.app/b4u-music-538/index.m3u8"
+        "name": "Bangla TV_538",
+        "url": "https://iptvlive-beta.vercel.app/bangla-tv-538/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png",
@@ -11088,28 +11130,28 @@
         "url": "https://iptvlive-beta.vercel.app/bangla-tv-540/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png",
-        "group": "Back channel",
-        "name": "Bangla TV_541",
-        "url": "https://iptvlive-beta.vercel.app/bangla-tv-541/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bijoy-tv.png",
         "group": "Back channel",
-        "name": "Bijoy TV_542",
-        "url": "https://iptvlive-beta.vercel.app/bijoy-tv-542/index.m3u8"
+        "name": "Bijoy TV_541",
+        "url": "https://iptvlive-beta.vercel.app/bijoy-tv-541/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/btv-national-2db28e10.png",
         "group": "Back channel",
-        "name": "BTV National_544",
-        "url": "https://iptvlive-beta.vercel.app/btv-national-544/index.m3u8"
+        "name": "BTV National_543",
+        "url": "https://iptvlive-beta.vercel.app/btv-national-543/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-btv-news-0646349a43.png",
         "group": "Back channel",
-        "name": "BTV News_545",
-        "url": "https://iptvlive-beta.vercel.app/btv-news-545/index.m3u8"
+        "name": "BTV News_544",
+        "url": "https://iptvlive-beta.vercel.app/btv-news-544/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-1.png",
+        "group": "Back channel",
+        "name": "Channel 1_545",
+        "url": "https://iptvlive-beta.vercel.app/channel-1-545/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-1.png",
@@ -11118,10 +11160,10 @@
         "url": "https://iptvlive-beta.vercel.app/channel-1-546/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-1.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-16.png",
         "group": "Back channel",
-        "name": "Channel 1_547",
-        "url": "https://iptvlive-beta.vercel.app/channel-1-547/index.m3u8"
+        "name": "Channel 16_547",
+        "url": "https://iptvlive-beta.vercel.app/channel-16-547/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-16.png",
@@ -11130,10 +11172,10 @@
         "url": "https://iptvlive-beta.vercel.app/channel-16-548/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-16.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-24.png",
         "group": "Back channel",
-        "name": "Channel 16_549",
-        "url": "https://iptvlive-beta.vercel.app/channel-16-549/index.m3u8"
+        "name": "Channel 24_549",
+        "url": "https://iptvlive-beta.vercel.app/channel-24-549/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-24.png",
@@ -11148,10 +11190,10 @@
         "url": "https://iptvlive-beta.vercel.app/channel-24-551/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-24.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-3cfc323d7c.png",
         "group": "Back channel",
-        "name": "Channel 24_552",
-        "url": "https://iptvlive-beta.vercel.app/channel-24-552/index.m3u8"
+        "name": "Colors_553",
+        "url": "https://iptvlive-beta.vercel.app/colors-553/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-3cfc323d7c.png",
@@ -11160,76 +11202,76 @@
         "url": "https://iptvlive-beta.vercel.app/colors-554/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-3cfc323d7c.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla.png",
         "group": "Back channel",
-        "name": "Colors_555",
-        "url": "https://iptvlive-beta.vercel.app/colors-555/index.m3u8"
+        "name": "Colors Bangla_555",
+        "url": "https://iptvlive-beta.vercel.app/colors-bangla-555/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla-hd.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla.png",
         "group": "Back channel",
         "name": "Colors Bangla_556",
         "url": "https://iptvlive-beta.vercel.app/colors-bangla-556/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla-hd.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla.png",
         "group": "Back channel",
         "name": "Colors Bangla_557",
         "url": "https://iptvlive-beta.vercel.app/colors-bangla-557/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla-hd.png",
-        "group": "Back channel",
-        "name": "Colors Bangla_558",
-        "url": "https://iptvlive-beta.vercel.app/colors-bangla-558/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-bangla-cinema.png",
         "group": "Back channel",
-        "name": "Colors Bangla Cinema_559",
-        "url": "https://iptvlive-beta.vercel.app/colors-bangla-cinema-559/index.m3u8"
+        "name": "Colors Bangla Cinema_558",
+        "url": "https://iptvlive-beta.vercel.app/colors-bangla-cinema-558/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/colors-cineplex.png",
         "group": "Back channel",
-        "name": "Colors Cineplex_560",
-        "url": "https://iptvlive-beta.vercel.app/colors-cineplex-560/index.m3u8"
+        "name": "Colors Cineplex_559",
+        "url": "https://iptvlive-beta.vercel.app/colors-cineplex-559/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dbc-news.png",
         "group": "Back channel",
-        "name": "DBC News_562",
-        "url": "https://iptvlive-beta.vercel.app/dbc-news-562/index.m3u8"
+        "name": "DBC News_561",
+        "url": "https://iptvlive-beta.vercel.app/dbc-news-561/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-national.png",
         "group": "Back channel",
-        "name": "DD National_563",
-        "url": "https://iptvlive-beta.vercel.app/dd-national-563/index.m3u8"
+        "name": "DD National_562",
+        "url": "https://iptvlive-beta.vercel.app/dd-national-562/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dd-saptagiri.png",
         "group": "Back channel",
-        "name": "DD Saptagiri_564",
-        "url": "https://iptvlive-beta.vercel.app/dd-saptagiri-564/index.m3u8"
+        "name": "DD Saptagiri_563",
+        "url": "https://iptvlive-beta.vercel.app/dd-saptagiri-563/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deepto-tv.png",
         "group": "Back channel",
-        "name": "Deepto TV_565",
-        "url": "https://iptvlive-beta.vercel.app/deepto-tv-565/index.m3u8"
+        "name": "Deepto TV_564",
+        "url": "https://iptvlive-beta.vercel.app/deepto-tv-564/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/desh-tv.png",
         "group": "Back channel",
-        "name": "Desh TV_566",
-        "url": "https://iptvlive-beta.vercel.app/desh-tv-566/index.m3u8"
+        "name": "Desh TV_565",
+        "url": "https://iptvlive-beta.vercel.app/desh-tv-565/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dhamaal.png",
         "group": "Back channel",
-        "name": "Dhamaal_567",
-        "url": "https://iptvlive-beta.vercel.app/dhamaal-567/index.m3u8"
+        "name": "Dhamaal_566",
+        "url": "https://iptvlive-beta.vercel.app/dhamaal-566/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/duronto-tv-2b3c7dd202.png",
+        "group": "Back channel",
+        "name": "Duronto TV_567",
+        "url": "https://iptvlive-beta.vercel.app/duronto-tv-567/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/duronto-tv-2b3c7dd202.png",
@@ -11238,16 +11280,16 @@
         "url": "https://iptvlive-beta.vercel.app/duronto-tv-568/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/duronto-tv-2b3c7dd202.png",
-        "group": "Back channel",
-        "name": "Duronto TV_569",
-        "url": "https://iptvlive-beta.vercel.app/duronto-tv-569/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekattor-tv.png",
         "group": "Back channel",
-        "name": "Ekattor TV_570",
-        "url": "https://iptvlive-beta.vercel.app/ekattor-tv-570/index.m3u8"
+        "name": "Ekattor TV_569",
+        "url": "https://iptvlive-beta.vercel.app/ekattor-tv-569/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekhon-tv.png",
+        "group": "Back channel",
+        "name": "Ekhon TV_570",
+        "url": "https://iptvlive-beta.vercel.app/ekhon-tv-570/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekhon-tv.png",
@@ -11256,28 +11298,28 @@
         "url": "https://iptvlive-beta.vercel.app/ekhon-tv-571/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekhon-tv.png",
-        "group": "Back channel",
-        "name": "Ekhon TV_572",
-        "url": "https://iptvlive-beta.vercel.app/ekhon-tv-572/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/epic-music.png",
         "group": "Back channel",
-        "name": "Epic Music_574",
-        "url": "https://iptvlive-beta.vercel.app/epic-music-574/index.m3u8"
+        "name": "Epic Music_573",
+        "url": "https://iptvlive-beta.vercel.app/epic-music-573/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/etv-cinema.png",
         "group": "Back channel",
-        "name": "ETV Cinema_575",
-        "url": "https://iptvlive-beta.vercel.app/etv-cinema-575/index.m3u8"
+        "name": "ETV Cinema_574",
+        "url": "https://iptvlive-beta.vercel.app/etv-cinema-574/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/etv-plus.png",
         "group": "Back channel",
-        "name": "ETV Plus HD_576",
-        "url": "https://iptvlive-beta.vercel.app/etv-plus-hd-576/index.m3u8"
+        "name": "ETV Plus HD_575",
+        "url": "https://iptvlive-beta.vercel.app/etv-plus-hd-575/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eurosport.png",
+        "group": "Back channel",
+        "name": "Eurosport_576",
+        "url": "https://iptvlive-beta.vercel.app/eurosport-576/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eurosport.png",
@@ -11286,10 +11328,10 @@
         "url": "https://iptvlive-beta.vercel.app/eurosport-577/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eurosport.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
         "group": "Back channel",
-        "name": "Eurosport_578",
-        "url": "https://iptvlive-beta.vercel.app/eurosport-578/index.m3u8"
+        "name": "G TV_578",
+        "url": "https://iptvlive-beta.vercel.app/g-tv-578/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
@@ -11298,22 +11340,22 @@
         "url": "https://iptvlive-beta.vercel.app/g-tv-579/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-tv.png",
-        "group": "Back channel",
-        "name": "G TV_580",
-        "url": "https://iptvlive-beta.vercel.app/g-tv-580/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hum-tv.png",
         "group": "Back channel",
-        "name": "Hum TV_585",
-        "url": "https://iptvlive-beta.vercel.app/hum-tv-585/index.m3u8"
+        "name": "Hum TV_584",
+        "url": "https://iptvlive-beta.vercel.app/hum-tv-584/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/islamic-tv.png",
         "group": "Back channel",
-        "name": "Islamic TV_587",
-        "url": "https://iptvlive-beta.vercel.app/islamic-tv-587/index.m3u8"
+        "name": "Islamic TV_586",
+        "url": "https://iptvlive-beta.vercel.app/islamic-tv-586/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalsha-movies.png",
+        "group": "Back channel",
+        "name": "Jalsha Movies_587",
+        "url": "https://iptvlive-beta.vercel.app/jalsha-movies-587/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalsha-movies.png",
@@ -11322,22 +11364,22 @@
         "url": "https://iptvlive-beta.vercel.app/jalsha-movies-588/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalsha-movies.png",
-        "group": "Back channel",
-        "name": "Jalsha Movies_589",
-        "url": "https://iptvlive-beta.vercel.app/jalsha-movies-589/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jamuna-tv.png",
         "group": "Back channel",
-        "name": "Jamuna TV_591",
-        "url": "https://iptvlive-beta.vercel.app/jamuna-tv-591/index.m3u8"
+        "name": "Jamuna TV_590",
+        "url": "https://iptvlive-beta.vercel.app/jamuna-tv-590/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/khushboo-bangla.png",
         "group": "Back channel",
-        "name": "Khushboo Bangla_593",
-        "url": "https://iptvlive-beta.vercel.app/khushboo-bangla-593/index.m3u8"
+        "name": "Khushboo Bangla_592",
+        "url": "https://iptvlive-beta.vercel.app/khushboo-bangla-592/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png",
+        "group": "Back channel",
+        "name": "Maasranga TV_593",
+        "url": "https://iptvlive-beta.vercel.app/maasranga-tv-593/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png",
@@ -11346,76 +11388,76 @@
         "url": "https://iptvlive-beta.vercel.app/maasranga-tv-594/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png",
-        "group": "Back channel",
-        "name": "Maasranga TV_595",
-        "url": "https://iptvlive-beta.vercel.app/maasranga-tv-595/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mbc-bollywood.png",
         "group": "Back channel",
-        "name": "MBC Bollywood_596",
-        "url": "https://iptvlive-beta.vercel.app/mbc-bollywood-596/index.m3u8"
+        "name": "MBC Bollywood_595",
+        "url": "https://iptvlive-beta.vercel.app/mbc-bollywood-595/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mohona-tv-a1da8879e5.png",
         "group": "Back channel",
-        "name": "Mohona TV_597",
-        "url": "https://iptvlive-beta.vercel.app/mohona-tv-597/index.m3u8"
+        "name": "Mohona TV_596",
+        "url": "https://iptvlive-beta.vercel.app/mohona-tv-596/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movie-bangla.png",
         "group": "Back channel",
-        "name": "Movie Bangla_598",
-        "url": "https://iptvlive-beta.vercel.app/movie-bangla-598/index.m3u8"
+        "name": "Movie Bangla_597",
+        "url": "https://iptvlive-beta.vercel.app/movie-bangla-597/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/my-tv.png",
         "group": "Back channel",
-        "name": "My TV_600",
-        "url": "https://iptvlive-beta.vercel.app/my-tv-600/index.m3u8"
+        "name": "My TV_599",
+        "url": "https://iptvlive-beta.vercel.app/my-tv-599/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/national-geographic.png",
         "group": "Back channel",
-        "name": "Nat Geo TV_601",
-        "url": "https://iptvlive-beta.vercel.app/nat-geo-tv-601/index.m3u8"
+        "name": "Nat Geo TV_600",
+        "url": "https://iptvlive-beta.vercel.app/nat-geo-tv-600/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nexus-tv.png",
         "group": "Back channel",
-        "name": "Nexus TV_602",
-        "url": "https://iptvlive-beta.vercel.app/nexus-tv-602/index.m3u8"
+        "name": "Nexus TV_601",
+        "url": "https://iptvlive-beta.vercel.app/nexus-tv-601/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/oscar-movies-bhojpuri.png",
         "group": "Back channel",
-        "name": "Oscar Movies Bhojpuri_603",
-        "url": "https://iptvlive-beta.vercel.app/oscar-movies-bhojpuri-603/index.m3u8"
+        "name": "Oscar Movies Bhojpuri_602",
+        "url": "https://iptvlive-beta.vercel.app/oscar-movies-bhojpuri-602/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/peace-tv-bangla.png",
         "group": "Back channel",
-        "name": "Peace TV Bangla_604",
-        "url": "https://iptvlive-beta.vercel.app/peace-tv-bangla-604/index.m3u8"
+        "name": "Peace TV Bangla_603",
+        "url": "https://iptvlive-beta.vercel.app/peace-tv-bangla-603/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptv-sports.png",
         "group": "Back channel",
-        "name": "PTV Sports_605",
-        "url": "https://iptvlive-beta.vercel.app/ptv-sports-605/index.m3u8"
+        "name": "PTV Sports_604",
+        "url": "https://iptvlive-beta.vercel.app/ptv-sports-604/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/raj-tv.png",
         "group": "Back channel",
-        "name": "Raj TV_606",
-        "url": "https://iptvlive-beta.vercel.app/raj-tv-606/index.m3u8"
+        "name": "Raj TV_605",
+        "url": "https://iptvlive-beta.vercel.app/raj-tv-605/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rajdhani-tv.png",
         "group": "Back channel",
-        "name": "Rajdhani TV_607",
-        "url": "https://iptvlive-beta.vercel.app/rajdhani-tv-607/index.m3u8"
+        "name": "Rajdhani TV_606",
+        "url": "https://iptvlive-beta.vercel.app/rajdhani-tv-606/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
+        "group": "Back channel",
+        "name": "RTV_607",
+        "url": "https://iptvlive-beta.vercel.app/rtv-607/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
@@ -11430,28 +11472,28 @@
         "url": "https://iptvlive-beta.vercel.app/rtv-609/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rtv.png",
-        "group": "Back channel",
-        "name": "RTV_610",
-        "url": "https://iptvlive-beta.vercel.app/rtv-610/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sa-tv.png",
         "group": "Back channel",
-        "name": "SA TV_611",
-        "url": "https://iptvlive-beta.vercel.app/sa-tv-611/index.m3u8"
+        "name": "SA TV_610",
+        "url": "https://iptvlive-beta.vercel.app/sa-tv-610/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-64faf3c524.png",
         "group": "Back channel",
-        "name": "Sananda_612",
-        "url": "https://iptvlive-beta.vercel.app/sananda-612/index.m3u8"
+        "name": "Sananda_611",
+        "url": "https://iptvlive-beta.vercel.app/sananda-611/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/shemaroo-bollywood.png",
         "group": "Back channel",
-        "name": "Shemaroo Bollywood_614",
-        "url": "https://iptvlive-beta.vercel.app/shemaroo-bollywood-614/index.m3u8"
+        "name": "Shemaroo Bollywood_613",
+        "url": "https://iptvlive-beta.vercel.app/shemaroo-bollywood-613/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
+        "group": "Back channel",
+        "name": "Somoy TV_614",
+        "url": "https://iptvlive-beta.vercel.app/somoy-tv-614/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
@@ -11460,10 +11502,10 @@
         "url": "https://iptvlive-beta.vercel.app/somoy-tv-615/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-aath.png",
         "group": "Back channel",
-        "name": "Somoy TV_616",
-        "url": "https://iptvlive-beta.vercel.app/somoy-tv-616/index.m3u8"
+        "name": "Sony Aath_616",
+        "url": "https://iptvlive-beta.vercel.app/sony-aath-616/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-aath.png",
@@ -11472,40 +11514,40 @@
         "url": "https://iptvlive-beta.vercel.app/sony-aath-617/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-aath.png",
-        "group": "Back channel",
-        "name": "Sony Aath_618",
-        "url": "https://iptvlive-beta.vercel.app/sony-aath-618/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-entertainment-tv.png",
         "group": "Back channel",
-        "name": "Sony Entertainment TV_620",
-        "url": "https://iptvlive-beta.vercel.app/sony-entertainment-tv-620/index.m3u8"
+        "name": "Sony Entertainment TV_619",
+        "url": "https://iptvlive-beta.vercel.app/sony-entertainment-tv-619/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-max.png",
         "group": "Back channel",
-        "name": "Sony Max HD_621",
-        "url": "https://iptvlive-beta.vercel.app/sony-max-hd-621/index.m3u8"
+        "name": "Sony Max HD_620",
+        "url": "https://iptvlive-beta.vercel.app/sony-max-hd-620/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-pal.png",
         "group": "Back channel",
-        "name": "Sony Pal_622",
-        "url": "https://iptvlive-beta.vercel.app/sony-pal-622/index.m3u8"
+        "name": "Sony Pal_621",
+        "url": "https://iptvlive-beta.vercel.app/sony-pal-621/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-sab.png",
         "group": "Back channel",
-        "name": "Sony SAB HD_623",
-        "url": "https://iptvlive-beta.vercel.app/sony-sab-hd-623/index.m3u8"
+        "name": "Sony SAB HD_622",
+        "url": "https://iptvlive-beta.vercel.app/sony-sab-hd-622/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/spondon.png",
         "group": "Back channel",
-        "name": "Spondon_624",
-        "url": "https://iptvlive-beta.vercel.app/spondon-624/index.m3u8"
+        "name": "Spondon_623",
+        "url": "https://iptvlive-beta.vercel.app/spondon-623/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-gold-de06c8e974.png",
+        "group": "Back channel",
+        "name": "Star Gold HD_624",
+        "url": "https://iptvlive-beta.vercel.app/star-gold-hd-624/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-gold-de06c8e974.png",
@@ -11514,16 +11556,16 @@
         "url": "https://iptvlive-beta.vercel.app/star-gold-hd-625/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-gold-de06c8e974.png",
-        "group": "Back channel",
-        "name": "Star Gold HD_626",
-        "url": "https://iptvlive-beta.vercel.app/star-gold-hd-626/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-gold-select-fa81030f74.png",
         "group": "Back channel",
-        "name": "Star Gold Select HD_627",
-        "url": "https://iptvlive-beta.vercel.app/star-gold-select-hd-627/index.m3u8"
+        "name": "Star Gold Select HD_626",
+        "url": "https://iptvlive-beta.vercel.app/star-gold-select-hd-626/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-jalsha.png",
+        "group": "Back channel",
+        "name": "Star Jalsha_627",
+        "url": "https://iptvlive-beta.vercel.app/star-jalsha-627/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-jalsha.png",
@@ -11538,22 +11580,22 @@
         "url": "https://iptvlive-beta.vercel.app/star-jalsha-629/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-jalsha.png",
-        "group": "Back channel",
-        "name": "Star Jalsha_630",
-        "url": "https://iptvlive-beta.vercel.app/star-jalsha-630/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-movies-2087bb49.png",
         "group": "Back channel",
-        "name": "Star Movies (India) HD_631",
-        "url": "https://iptvlive-beta.vercel.app/star-movies-india-hd-631/index.m3u8"
+        "name": "Star Movies (India) HD_630",
+        "url": "https://iptvlive-beta.vercel.app/star-movies-india-hd-630/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-movies-select-37627406.png",
         "group": "Back channel",
-        "name": "Star Movies Select HD_632",
-        "url": "https://iptvlive-beta.vercel.app/star-movies-select-hd-632/index.m3u8"
+        "name": "Star Movies Select HD_631",
+        "url": "https://iptvlive-beta.vercel.app/star-movies-select-hd-631/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-plus-166000bdde.png",
+        "group": "Back channel",
+        "name": "Star Plus_633",
+        "url": "https://iptvlive-beta.vercel.app/star-plus-633/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-plus-166000bdde.png",
@@ -11562,34 +11604,34 @@
         "url": "https://iptvlive-beta.vercel.app/star-plus-634/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-star-plus-166000bdde.png",
-        "group": "Back channel",
-        "name": "Star Plus_635",
-        "url": "https://iptvlive-beta.vercel.app/star-plus-635/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/suriyan-tv.png",
         "group": "Back channel",
-        "name": "Suriyan TV_636",
-        "url": "https://iptvlive-beta.vercel.app/suriyan-tv-636/index.m3u8"
+        "name": "Suriyan TV_635",
+        "url": "https://iptvlive-beta.vercel.app/suriyan-tv-635/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/t-sports.png",
         "group": "Back channel",
-        "name": "T Sports_637",
-        "url": "https://iptvlive-beta.vercel.app/t-sports-637/index.m3u8"
+        "name": "T Sports_636",
+        "url": "https://iptvlive-beta.vercel.app/t-sports-636/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/thanthi-one.png",
         "group": "Back channel",
-        "name": "Thanthi One_638",
-        "url": "https://iptvlive-beta.vercel.app/thanthi-one-638/index.m3u8"
+        "name": "Thanthi One_637",
+        "url": "https://iptvlive-beta.vercel.app/thanthi-one-637/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png",
         "group": "Back channel",
-        "name": "Zee Bangla_640",
-        "url": "https://iptvlive-beta.vercel.app/zee-bangla-640/index.m3u8"
+        "name": "Zee Bangla_639",
+        "url": "https://iptvlive-beta.vercel.app/zee-bangla-639/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla-sonar.png",
+        "group": "Back channel",
+        "name": "Zee Bangla Sonar_641",
+        "url": "https://iptvlive-beta.vercel.app/zee-bangla-sonar-641/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla-sonar.png",
@@ -11598,10 +11640,10 @@
         "url": "https://iptvlive-beta.vercel.app/zee-bangla-sonar-642/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla-sonar.png",
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-cinema.png",
         "group": "Back channel",
-        "name": "Zee Bangla Sonar_643",
-        "url": "https://iptvlive-beta.vercel.app/zee-bangla-sonar-643/index.m3u8"
+        "name": "Zee Cinema_643",
+        "url": "https://iptvlive-beta.vercel.app/zee-cinema-643/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-cinema.png",
@@ -11610,16 +11652,16 @@
         "url": "https://iptvlive-beta.vercel.app/zee-cinema-644/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-cinema.png",
-        "group": "Back channel",
-        "name": "Zee Cinema_645",
-        "url": "https://iptvlive-beta.vercel.app/zee-cinema-645/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-tamil.png",
         "group": "Back channel",
-        "name": "Zee Tamil_646",
-        "url": "https://iptvlive-beta.vercel.app/zee-tamil-646/index.m3u8"
+        "name": "Zee Tamil_645",
+        "url": "https://iptvlive-beta.vercel.app/zee-tamil-645/index.m3u8"
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-zee-tv-b659c984ad.png",
+        "group": "Back channel",
+        "name": "Zee TV_646",
+        "url": "https://iptvlive-beta.vercel.app/zee-tv-646/index.m3u8"
     },
     {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-zee-tv-b659c984ad.png",
@@ -11628,16 +11670,10 @@
         "url": "https://iptvlive-beta.vercel.app/zee-tv-647/index.m3u8"
     },
     {
-        "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/repaired-zee-tv-b659c984ad.png",
-        "group": "Back channel",
-        "name": "Zee TV_648",
-        "url": "https://iptvlive-beta.vercel.app/zee-tv-648/index.m3u8"
-    },
-    {
         "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png",
         "group": "Back channel",
-        "name": "Zoom_649",
-        "url": "https://iptvlive-beta.vercel.app/zoom-649/index.m3u8"
+        "name": "Zoom_648",
+        "url": "https://iptvlive-beta.vercel.app/zoom-648/index.m3u8"
     },
     {
         "logo": "https://198.195.239.50/img/channels/BTV.HD.png",
