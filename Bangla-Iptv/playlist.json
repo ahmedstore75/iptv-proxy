@@ -1,10 +1,10 @@
 {
     "channels": [
         {
-            "name": "ASIAN.TV.HD",
+            "name": "ATN.BANGLA.HD",
             "category": "Bangla",
-            "url": "http://198.195.239.50:8095/ASIAN.TV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/ASIAN%20TV.png",
+            "url": "http://198.195.239.50:8095/ATN.BANGLA.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ATN%20BANGLA.png",
             "status": "visible"
         },
         {
@@ -22,6 +22,13 @@
             "status": "visible"
         },
         {
+            "name": "BIJOY.TV.HD",
+            "category": "Bangla",
+            "url": "http://198.195.239.50:8095/BIJOY.TV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/BIJOY_TV_HD.png",
+            "status": "visible"
+        },
+        {
             "name": "BOISAKHI.TV.HD",
             "category": "Bangla",
             "url": "http://198.195.239.50:8095/BOISAKHI.TV.HD/index.m3u8",
@@ -36,31 +43,10 @@
             "status": "visible"
         },
         {
-            "name": "BTVCHATTAGRAM",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/BTVCHATTAGRAM/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/BTVCHATTAGRAM.png",
-            "status": "visible"
-        },
-        {
             "name": "CHANNEL.I.HD",
             "category": "Bangla",
             "url": "http://198.195.239.50:8095/CHANNEL.I.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/CHANNEL%20I.png",
-            "status": "visible"
-        },
-        {
-            "name": "CHANNEL1",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/CHANNEL1/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/CHANNEL1.png",
-            "status": "visible"
-        },
-        {
-            "name": "CHANNEL9",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/CHANNEL9/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/CHANNEL9.png",
             "status": "visible"
         },
         {
@@ -71,20 +57,6 @@
             "status": "visible"
         },
         {
-            "name": "DESH.TV.HD",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/DESH.TV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/DESH_TV_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "EKUSHEY.TV",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/EKUSHEY.TV/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/EKUSHEY_TV.png",
-            "status": "visible"
-        },
-        {
             "name": "GAZI.TV.HD",
             "category": "Bangla",
             "url": "http://198.195.239.50:8095/GAZI.TV.HD/index.m3u8",
@@ -92,38 +64,31 @@
             "status": "visible"
         },
         {
-            "name": "IQRAA.TV.BANGLA",
+            "name": "Lotus.TV.HD",
             "category": "Bangla",
-            "url": "http://198.195.239.50:8095/IQRAA.TV.BANGLA/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/IQRAA_TV_BANGLA.png",
+            "url": "http://198.195.239.50:8095/Lotus.TV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/LOTUS%20TV.png",
             "status": "visible"
         },
         {
-            "name": "MY.TV.HD",
+            "name": "MASRANGA.TV.HD",
             "category": "Bangla",
-            "url": "http://198.195.239.50:8095/MY.TV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/MY_TV_HD.png",
+            "url": "http://198.195.239.50:8095/MASRANGA.TV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/MAASRANGA%20HD.png",
             "status": "visible"
         },
         {
-            "name": "PEACE.TV.BANGLA.HD",
+            "name": "NTV.HD",
             "category": "Bangla",
-            "url": "http://198.195.239.50:8095/PEACE.TV.BANGLA.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/PEACE%20TV%20BANGLA.png",
+            "url": "http://198.195.239.50:8095/NTV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/NTV.png",
             "status": "visible"
         },
         {
-            "name": "SATV.HD",
-            "category": "Bangla",
-            "url": "http://198.195.239.50:8095/SATV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/SATV_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "AKASH.BANGLA",
+            "name": "COLORS.BANGLA.CINEMA",
             "category": "Indian Bangla",
-            "url": "http://198.195.239.50:8095/AKASH.BANGLA/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/AKASH_BANGLA.png",
+            "url": "http://198.195.239.50:8095/COLORS.BANGLA.CINEMA/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/COLORS%20BANGLA%20CINEMA.png",
             "status": "visible"
         },
         {
@@ -141,17 +106,17 @@
             "status": "visible"
         },
         {
+            "name": "ETV.BANGLA.HD",
+            "category": "Indian Bangla",
+            "url": "http://198.195.239.50:8095/ETV.BANGLA.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ETV_BANGLA_HD.png",
+            "status": "visible"
+        },
+        {
             "name": "JALSHA.MOVIES.HD",
             "category": "Indian Bangla",
             "url": "http://198.195.239.50:8095/JALSHA.MOVIES.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/JALSHA%20MOVIES%20HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "KHUSHBOO.BANGLA",
-            "category": "Indian Bangla",
-            "url": "http://198.195.239.50:8095/KHUSHBOO.BANGLA/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/KHUSHBOO_BANGLA.png",
             "status": "visible"
         },
         {
@@ -169,6 +134,20 @@
             "status": "visible"
         },
         {
+            "name": "SUN.BANGLA.HD",
+            "category": "Indian Bangla",
+            "url": "http://198.195.239.50:8095/SUN.BANGLA.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SUN%20BANGLA%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "ZEE.BANGLA.CINEMA",
+            "category": "Indian Bangla",
+            "url": "http://198.195.239.50:8095/ZEE.BANGLA.CINEMA/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ZEE%20BANGLA%20CINEMA.png",
+            "status": "visible"
+        },
+        {
             "name": "ZEE.BANGLA.HD",
             "category": "Indian Bangla",
             "url": "http://198.195.239.50:8095/ZEE.BANGLA.HD/index.m3u8",
@@ -176,31 +155,10 @@
             "status": "visible"
         },
         {
-            "name": "ZEE.BANGLA.SONAR",
-            "category": "Indian Bangla",
-            "url": "http://198.195.239.50:8095/ZEE.BANGLA.SONAR/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/ZEE_BANGLA_SONAR.png",
-            "status": "visible"
-        },
-        {
             "name": "A.SPORTS.HD",
             "category": "Sports",
             "url": "http://198.195.239.50:8095/A.SPORTS.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/A%20SPORTS%20HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "BEIN.SPORTS.1",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/BEIN.SPORTS.1/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/BEIN_SPORTS_1.png",
-            "status": "visible"
-        },
-        {
-            "name": "BEIN.SPORTS.2",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/BEIN.SPORTS.2/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/BEIN_SPORTS_2.png",
             "status": "visible"
         },
         {
@@ -215,13 +173,6 @@
             "category": "Sports",
             "url": "http://198.195.239.50:8095/PTV-SPORTS-HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/PTV%20SPORTS%20HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "SKY.SPORTS.CRICKET.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/SKY.SPORTS.CRICKET.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/SKY_SPORTS_CRICKET_HD.png",
             "status": "visible"
         },
         {
@@ -243,6 +194,13 @@
             "category": "Sports",
             "url": "http://198.195.239.50:8095/SONY.SPORTS.3/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/SONY%20SPORTS3%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "SONY.SPORTS.4",
+            "category": "Sports",
+            "url": "http://198.195.239.50:8095/SONY.SPORTS.4/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SONY%20SPORTS4%20HD.png",
             "status": "visible"
         },
         {
@@ -295,76 +253,6 @@
             "status": "visible"
         },
         {
-            "name": "T.SPORTS.FUL.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/T.SPORTS.FUL.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/T%20SPORTS.png",
-            "status": "visible"
-        },
-        {
-            "name": "TEN.CRICKET.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TEN.CRICKET.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TEN%20CRICKET.png",
-            "status": "visible"
-        },
-        {
-            "name": "TEN.SPORTS.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TEN.SPORTS.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TEN_SPORTS_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "TNT.SPORTS.1.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TNT.SPORTS.1.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TNT_SPORTS_1_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "TNT.SPORTS.2.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TNT.SPORTS.2.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TNT_SPORTS_2_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "TNT.SPORTS.3.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TNT.SPORTS.3.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TNT_SPORTS_3_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "TNT.SPORTS.4.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/TNT.SPORTS.4.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/TNT_SPORTS_4_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "WILLOW.CRICKET.2.HD",
-            "category": "Sports",
-            "url": "http://198.195.239.50:8095/WILLOW.CRICKET.2.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/WILLOW_CRICKET_2_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "AAJ.TAK.HD",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/AAJ.TAK.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/AAJ_TAK_HD.png",
-            "status": "visible"
-        },
-        {
-            "name": "ABP.NEWS",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/ABP.NEWS/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/ABP_NEWS.png",
-            "status": "visible"
-        },
-        {
             "name": "ALJAZEERA.HD",
             "category": "News",
             "url": "http://198.195.239.50:8095/ALJAZEERA.HD/index.m3u8",
@@ -372,17 +260,17 @@
             "status": "visible"
         },
         {
-            "name": "BBC.WORLD",
+            "name": "ATN.NEWS.HD",
             "category": "News",
-            "url": "http://198.195.239.50:8095/BBC.WORLD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/BBC_WORLD.png",
+            "url": "http://198.195.239.50:8095/ATN.NEWS.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ATN%20NEWS.png",
             "status": "visible"
         },
         {
-            "name": "BTV.NEWS",
+            "name": "BBC.NEWS",
             "category": "News",
-            "url": "http://198.195.239.50:8095/BTV.NEWS/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/BTV.HD.png",
+            "url": "http://198.195.239.50:8095/BBC.NEWS/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/BBC%20NEWS.png",
             "status": "visible"
         },
         {
@@ -393,10 +281,10 @@
             "status": "visible"
         },
         {
-            "name": "CNN.INTERNATIONAL",
+            "name": "DBC.NEWS.HD",
             "category": "News",
-            "url": "http://198.195.239.50:8095/CNN.INTERNATIONAL/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/CNN_INTERNATIONAL.png",
+            "url": "http://198.195.239.50:8095/DBC.NEWS.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/DBC%20NEWS.png",
             "status": "visible"
         },
         {
@@ -404,6 +292,13 @@
             "category": "News",
             "url": "http://198.195.239.50:8095/DW.NEWS.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/images__8_.png",
+            "status": "visible"
+        },
+        {
+            "name": "EKATTOR.TV.HD",
+            "category": "News",
+            "url": "http://198.195.239.50:8095/EKATTOR.TV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/EKATTOR_TV.png",
             "status": "visible"
         },
         {
@@ -421,45 +316,10 @@
             "status": "visible"
         },
         {
-            "name": "NAGORIK.TV.HD",
+            "name": "JAMUNA.TV",
             "category": "News",
-            "url": "http://198.195.239.50:8095/NAGORIK.TV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/NAGORIK.png",
-            "status": "visible"
-        },
-        {
-            "name": "NDTV.INDIA",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/NDTV.INDIA/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/NDTV_INDIA.png",
-            "status": "visible"
-        },
-        {
-            "name": "NEWS.24",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/NEWS.24/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/images__10_.jpg",
-            "status": "visible"
-        },
-        {
-            "name": "R.BANGLA.NEWS",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/R.BANGLA.NEWS/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/R_BANGLA_NEWS.png",
-            "status": "visible"
-        },
-        {
-            "name": "SAMAA.NEWS",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/SAMAA.NEWS/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/SAMAA_NEWS.png",
-            "status": "visible"
-        },
-        {
-            "name": "SANGSAD.TV.HD",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/SANGSAD.TV.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/SANGSAD_TV_HD.png",
+            "url": "http://198.195.239.50:8095/JAMUNA.TV/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/JAMUNA%20TV.png",
             "status": "visible"
         },
         {
@@ -470,10 +330,17 @@
             "status": "visible"
         },
         {
-            "name": "ZEE.NEWS.HD",
-            "category": "News",
-            "url": "http://198.195.239.50:8095/ZEE.NEWS.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/ZEE_NEWS_HD.png",
+            "name": "AND.FLIX.HD",
+            "category": "Hindi",
+            "url": "http://198.195.239.50:8095/AND.FLIX.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/AND_FLIX_HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "AND.PRIVE.HD",
+            "category": "Hindi",
+            "url": "http://198.195.239.50:8095/AND.PRIVE.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/AND_PRIVE_HD.png",
             "status": "visible"
         },
         {
@@ -540,6 +407,13 @@
             "status": "visible"
         },
         {
+            "name": "STAR.GOLD.2HD",
+            "category": "Hindi",
+            "url": "http://198.195.239.50:8095/STAR.GOLD.2HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/STAR%20GOLD%202%20HD.png",
+            "status": "visible"
+        },
+        {
             "name": "STAR.GOLD.HD",
             "category": "Hindi",
             "url": "http://198.195.239.50:8095/STAR.GOLD.HD/index.m3u8",
@@ -575,13 +449,6 @@
             "status": "visible"
         },
         {
-            "name": "UNITE8.1.HD",
-            "category": "Hindi",
-            "url": "http://198.195.239.50:8095/UNITE8.1.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/images__11_.jpg",
-            "status": "visible"
-        },
-        {
             "name": "ZEE.CINEMA.HD",
             "category": "Hindi",
             "url": "http://198.195.239.50:8095/ZEE.CINEMA.HD/index.m3u8",
@@ -603,6 +470,13 @@
             "status": "visible"
         },
         {
+            "name": "BBC.Earth.HD",
+            "category": "Documentary",
+            "url": "http://198.195.239.50:8095/BBC.Earth.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/BBC%20EARTH%20HD.png",
+            "status": "visible"
+        },
+        {
             "name": "DISCOVERY.HD",
             "category": "Documentary",
             "url": "http://198.195.239.50:8095/DISCOVERY.HD/index.m3u8",
@@ -614,6 +488,13 @@
             "category": "Documentary",
             "url": "http://198.195.239.50:8095/HISTORY.TV.18.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/HISTORY%20TV%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "LOVE.NATURE.HD",
+            "category": "Documentary",
+            "url": "http://198.195.239.50:8095/LOVE.NATURE.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/LOVE%20NATURE.png",
             "status": "visible"
         },
         {
@@ -652,24 +533,17 @@
             "status": "visible"
         },
         {
+            "name": "XPLOR.HD",
+            "category": "Documentary",
+            "url": "http://198.195.239.50:8095/XPLOR.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/AND%20XPLORE.png",
+            "status": "visible"
+        },
+        {
             "name": "CARTON.NETWORK.HD",
             "category": "Kids",
             "url": "http://198.195.239.50:8095/CARTON.NETWORK.HD/index.m3u8",
             "logo": "http://198.195.239.50/img/channels/images__2_.png",
-            "status": "visible"
-        },
-        {
-            "name": "DISNEY.CHANNEL",
-            "category": "Kids",
-            "url": "http://198.195.239.50:8095/DISNEY.CHANNEL/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/DISNEY_CHANNEL.png",
-            "status": "visible"
-        },
-        {
-            "name": "DISNEY.INTERNATIONAL.HD",
-            "category": "Kids",
-            "url": "http://198.195.239.50:8095/DISNEY.INTERNATIONAL.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/DISNEY_INTERNATIONAL_HD.png",
             "status": "visible"
         },
         {
@@ -680,6 +554,27 @@
             "status": "visible"
         },
         {
+            "name": "ETV.BAL.BHARAT",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/ETV.BAL.BHARAT/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/BAL%20BHARAT.png",
+            "status": "visible"
+        },
+        {
+            "name": "HUNGAMA",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/HUNGAMA/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/HUNGAMA.png",
+            "status": "visible"
+        },
+        {
+            "name": "NICK",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/NICK/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/NICK.png",
+            "status": "visible"
+        },
+        {
             "name": "NICK.JR",
             "category": "Kids",
             "url": "http://198.195.239.50:8095/NICK.JR/index.m3u8",
@@ -687,17 +582,87 @@
             "status": "visible"
         },
         {
-            "name": "SANGEET.BANGLA",
-            "category": "Music",
-            "url": "http://198.195.239.50:8095/SANGEET.BANGLA/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/SANGEET%20BANGLA.png",
+            "name": "POGO",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/POGO/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/POGO.png",
             "status": "visible"
         },
         {
-            "name": "COLORS.INFINITY.HD",
+            "name": "SONIC",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/SONIC/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SONIC.png",
+            "status": "visible"
+        },
+        {
+            "name": "SONY.YAY",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/SONY.YAY/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SONY%20YAY.png",
+            "status": "visible"
+        },
+        {
+            "name": "SUPER.HUNGAMA",
+            "category": "Kids",
+            "url": "http://198.195.239.50:8095/SUPER.HUNGAMA/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SUPER%20HUNGAMA.png",
+            "status": "visible"
+        },
+        {
+            "name": "ZING.MUSIC",
+            "category": "Music",
+            "url": "http://198.195.239.50:8095/ZING.MUSIC/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ZING.png",
+            "status": "visible"
+        },
+        {
+            "name": "ZOOM.MUSIC",
+            "category": "Music",
+            "url": "http://198.195.239.50:8095/ZOOM.MUSIC/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ZOOM.png",
+            "status": "visible"
+        },
+        {
+            "name": "AXN.HD",
             "category": "Other",
-            "url": "http://198.195.239.50:8095/COLORS.INFINITY.HD/index.m3u8",
-            "logo": "http://198.195.239.50/img/channels/COLORS_INFINITY_HD.png",
+            "url": "http://198.195.239.50:8095/AXN.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/AXN%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "HUM.MASALA.TV",
+            "category": "Other",
+            "url": "http://198.195.239.50:8095/HUM.MASALA.TV/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/HUM_MASALA_TV.png",
+            "status": "visible"
+        },
+        {
+            "name": "MADANI.TV.HD",
+            "category": "Other",
+            "url": "http://198.195.239.50:8095/MADANI.TV.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/MADANI%20TV%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "MNX.HD",
+            "category": "Other",
+            "url": "http://198.195.239.50:8095/MNX.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/MNX%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "SONY.PIX.HD",
+            "category": "Other",
+            "url": "http://198.195.239.50:8095/SONY.PIX.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/SONY%20PIX%20HD.png",
+            "status": "visible"
+        },
+        {
+            "name": "ZEE.CAFE.HD",
+            "category": "Other",
+            "url": "http://198.195.239.50:8095/ZEE.CAFE.HD/index.m3u8",
+            "logo": "http://198.195.239.50/img/channels/ZEE%20CAFE%20HD.png",
             "status": "visible"
         }
     ],
